@@ -25,7 +25,9 @@ Es folgt eine "Schnellübersicht" über die Ordnerstruktur des Fit-Frontend Proj
         Enthält die `auth.guard.ts`. Der Guard bildet die Hauptkomponente welche die Authentifizierung mit Keycloak händelt und überprüft ebenfalls die Zugriffsrechte für die unterschiedlichen Bereiche der Anwendung überprüft.
 
         - \components  
-        <TODO schrieben>
+        Enthält einige Components die als zentrale Strukturen der Anwendung zum Einsatz kommen. Dies sind zum einen die `contact` und `footer` Komponenten, welche wie `privacy` auschließlich statischen Text zu jeweils Kontaktdaten und der darstellen des Pagefooters enthalten.  
+        Die Komponente `navigation-bar` beinhalten die Navigationsleiste und wird in der `app.component.html` referenziert.  
+        Die Komponente `home` beinhaltet die Landingpage der Anwendung und wird als Route in der `app-routing.module.ts` referenziert.
 
         - \privacy  
         Enthält eine einzelne Component. Diese beinhaltet die Datenschutzerklärung[^1] des FITs in der `.html`-Datei als (semi-)plain-text.
