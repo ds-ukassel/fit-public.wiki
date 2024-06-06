@@ -15,27 +15,27 @@ Hier eine Kurzübersicht über die wichtigsten Dependencies des Projektes.
 # Struktur
 Es folgt eine "Schnellübersicht" über die Ordnerstruktur des Fit-Frontend Projektes.
 
-- \app
-    - \config  
+- **\app**
+    - **\config**  
     Enthällt eine Liste an Key-Value-Paar-Objekten die vorranging die Nutzerrollen (siehe Keycloak) beinhalten.
 
-    - \core  
-    <TODO nach allen Unterpunkten>
-       - \auth  
+    - **\core**  
+    Dieser Abschnitt ist der Sammelplatz für alle technischen Strukturen die entweder genutzt werden, um mit Schnittstellen anderer Services zu kommunizieren (`serive`, `guard`) oder anwendungsübergreifende Kontrollmechanismen bereitzustellen (`guard`, `interceptor`, `models` und Hilfsstrukturen). In diesem Projekt zählen ebenfalls einige Oberflächenelemte dazu (siehe `components`).
+       - **\auth**  
         Enthält die `auth.guard.ts`. Der Guard bildet die Hauptkomponente welche die Authentifizierung mit Keycloak händelt und überprüft ebenfalls die Zugriffsrechte für die unterschiedlichen Bereiche der Anwendung überprüft.
 
-        - \components  
+        - **\components**  
         Enthält einige Components die als zentrale Strukturen der Anwendung zum Einsatz kommen. Dies sind zum einen die `contact` und `footer` Komponenten, welche wie `privacy` auschließlich statischen Text zu jeweils Kontaktdaten und der darstellen des Pagefooters enthalten.  
         Die Komponente `navigation-bar` beinhalten die Navigationsleiste und wird in der `app.component.html` referenziert.  
         Die Komponente `home` beinhaltet die Landingpage der Anwendung und wird als Route in der `app-routing.module.ts` referenziert.
 
-        - \privacy  
+        - **\privacy**  
         Enthält eine einzelne Component. Diese beinhaltet die Datenschutzerklärung[^1] des FITs in der `.html`-Datei als (semi-)plain-text.
         
-        - \services
+        - **\services**
         Enthält eine Vielzahl an Unterordnern, jeder mit einem einzelnen Service. Diese sind nach Best-Practice[^2] aufgebaut und spiegeln die jeweilige API-Schnittstellen des Backends wider. Die API ist als RESTful-API basierend auf den Datenbankentitäten organisiert.
-    - \modules
-    - \shared
+    - **\modules**
+    - **\shared**
 
 [^1]: DSGVO lässt grüßen.
 [^2]: vgl. [angular.io/guide/architecture-services](https://v17.angular.io/guide/architecture-services)
