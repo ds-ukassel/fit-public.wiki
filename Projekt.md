@@ -37,5 +37,7 @@ Es folgt eine "Schnellübersicht" über die Ordnerstruktur des Fit-Frontend Proj
     - **\modules**
     - **\shared**
 
-[^1]: DSGVO lässt grüßen.
+***
+
+[^1]: DSGVO lässt grüßen.  
 [^2]: vgl. [angular.io/guide/architecture-services](https://v17.angular.io/guide/architecture-services)
