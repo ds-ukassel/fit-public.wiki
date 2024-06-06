@@ -1,21 +1,39 @@
 # Dependencies
 Hier eine Kurzübersicht über die wichtigsten Dependencies des Projektes.
 
-| Package                | Version   | Use   |
+| Package                | Version   | Nutzen   |
 | ---------------------- | --------: | ----- |
-| Angular                | v16.02.12 | Main framework |
-| angular-ex/semantic-ui | v16.1.1   | UI framework |
-| Typescript             | v4.9.3    | Programming Language |
-| keycloak-js            | v21.1.2   | Authetifikation Servic |
-| keycloak-angular       | v14.2.0   | Keycloak Wrapper for Angular |
-| ckeditor               | v14.2.0   | Texteditor used by Users to write articles |
-| chart.js               | v4.4.2    | Charts for displaying member groups, article submission and others |
-| ng2-charts             | v5.0.4    | Charts Wrapper for Angular |
+| Angular                | v16.02.12 | Haupt-Framework |
+| angular-ex/semantic-ui | v16.1.1   | UI Framework |
+| Typescript             | v4.9.3    | Programmiersprache |
+| keycloak-js            | v21.1.2   | Authentifizierungsservice |
+| keycloak-angular       | v14.2.0   | Keycloak Wrapper für Angular |
+| ckeditor               | v14.2.0   | Texteditor für Artikel und weiter Nutzereingaben |
+| chart.js               | v4.4.2    | Diagramme zur Übersicht über Nutzergruppen, Artikelzahlen usw. |
+| ng2-charts             | v5.0.4    | chart.js Wrapper für Angular |
 
 # Struktur
-TODO
-- app
-    - config
-    - core
-    - modules
-    - shared
+Es folgt eine "Schnellübersicht" über die Ordnerstruktur des Fit-Frontend Projektes.
+
+- \app
+    - \config  
+    Enthällt eine Liste an Key-Value-Paar-Objekten die vorranging die Nutzerrollen (siehe Keycloak) beinhalten.
+
+    - \core  
+    <TODO nach allen Unterpunkten>
+       - \auth  
+        Enthält die `auth.guard.ts`. Der Guard bildet die Hauptkomponente welche die Authentifizierung mit Keycloak händelt und überprüft ebenfalls die Zugriffsrechte für die unterschiedlichen Bereiche der Anwendung überprüft.
+
+        - \components  
+        <TODO schrieben>
+
+        - \privacy  
+        Enthält eine einzelne Component. Diese beinhaltet die Datenschutzerklärung[^1] des FITs in der `.html`-Datei als (semi-)plain-text.
+        
+        - \services
+        Enthält eine Vielzahl an Unterordnern, jeder mit einem einzelnen Service. Diese sind nach Best-Practice[^2] aufgebaut und spiegeln die jeweilige API-Schnittstellen des Backends wider. Die API ist als RESTful-API basierend auf den Datenbankentitäten organisiert.
+    - \modules
+    - \shared
+
+[^1]: DSGVO lässt grüßen.
+[^2]: vgl. [angular.io/guide/architecture-services](https://v17.angular.io/guide/architecture-services)
