@@ -36,6 +36,14 @@ Es folgt eine "Schnellübersicht" über die Ordnerstruktur des Fit-Frontend Proj
         Enthält eine Vielzahl an Unterordnern, jeder mit einem einzelnen Service. Diese sind nach Best-Practice[^2] aufgebaut und spiegeln die jeweilige API-Schnittstellen des Backends wider. Die API ist als RESTful-API basierend auf den Datenbankentitäten organisiert.
     - **\modules**
     - **\shared**
+        - **\components**
+        - **\constants**  
+        Enthält mehrere Datein die, wie der Name vermuten lässt, konstante Werte enthalten, die in der gesamten Anwendung genutzt werden. Erwähnenswert ist hier, das eine dieser Datein die Basisrouten für die RESTfull API des Backends enthällt (`URLs.constants.ts`).
+        - **\directives**  
+        Enthält eine Angular-Directive mit deren Hilfe die Validierung von E-Mail-Adressen bei manueller Nutzereingabe überpfrüft wird. 
+        - **\models**
+        - **\utils**  
+        Enthält eine einzelne Datei mit dem Namen `monday.helper.ts` (Brauchen wir nicht alle ein bisschen Hilfe an Montagen?). Diese berechnet den nächst möglichen Montag, um interne Nachrichten zu versenden.
 
 ***
 
