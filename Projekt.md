@@ -42,7 +42,7 @@ Es folgt eine "Schnellübersicht" über die Ordnerstruktur des Fit-Frontend Proj
         - **\directives**  
         Enthält eine Angular-Directive mit deren Hilfe die Validierung von E-Mail-Adressen bei manueller Nutzereingabe überpfrüft wird. 
         - **\models**
-        Enthält die Datenbank-Entitäten der Anwendung. Diese sind `admin-mail`, `article`, `institutions`, `internal-message`, `topic`, `users`. Für eine tiefergehende Erklärung siehe den Abschnitt (Model)[https://github.com/sekassel-research/fit-frontend/wiki/Projekt#model]
+        Enthält die Datenbank-Entitäten der Anwendung. Diese sind `admin-mail`, `article`, `institutions`, `internal-message`, `topic`, `users`. Für eine tiefergehende Erklärung siehe den Abschnitt [Model](https://github.com/sekassel-research/fit-frontend/wiki/Projekt#model)
             - **http-params**  
             Enthält die DTO-Objekte die für die HTTP-Kommunikation mit dem Backend genutzt werden. Für jede Modelentität existiert ein entsprechendes DTO (z.B `user.model.ts` -> `userHttpParameterDTO.interface.ts`)
         - **\utils**  
