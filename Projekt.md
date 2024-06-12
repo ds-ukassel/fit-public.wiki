@@ -8,7 +8,7 @@ Hier eine Kurzübersicht über die wichtigsten Dependencies des Projektes.
 | Typescript             | v4.9.3    | Programmiersprache |
 | keycloak-js            | v21.1.2   | Authentifizierungsservice |
 | keycloak-angular       | v14.2.0   | Keycloak Wrapper für Angular |
-| ckeditor               | v14.2.0   | Texteditor für Artikel und weiter Nutzereingaben |
+| ckeditor               | v41.3.1   | Texteditor für Artikel und weiter Nutzereingaben |
 | chart.js               | v4.4.2    | Diagramme zur Übersicht über Nutzergruppen, Artikelzahlen usw. |
 | ng2-charts             | v5.0.4    | chart.js Wrapper für Angular |
 
