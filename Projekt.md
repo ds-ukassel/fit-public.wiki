@@ -35,7 +35,8 @@ Es folgt eine "Schnellübersicht" über die Ordnerstruktur des Fit-Frontend Proj
         - **\services**
         Enthält eine Vielzahl an Unterordnern, jeder mit einem einzelnen Service. Diese sind nach Best-Practice[^2] aufgebaut und spiegeln die jeweilige API-Schnittstellen des Backends wider. Die API ist als RESTful-API basierend auf den Datenbankentitäten organisiert.
     - **\modules**
-    - **\shared**
+    - **\shared**  
+    Dieser Abschnitt ist Sammelplatz aller Elemente, die über die gesammte Anwendung genutzt werden. Dies Umfasst zum Beispiel das Datenmodel und wiederverwendbare Oberflächenkomponenten.
         - **\components**  
         Enthält eine Vielzahl an Angular-Components die in den Modulen der Anwendung verwendet werden. Diese sind hier eingeordnet, anstelle eines Unterordners eines Moduls, da sie in mehr als einem Hauptmodul (z.B. `modules/admin` etc.) Verwendung finden. Mit der Verallgemeinerung dieser Komponenten wird sichergestellt, dass das Verhalten einzelner Oberflächenelemente wiedererkennbar und konsistent für den Nutzer ist.
         - **\constants**  
