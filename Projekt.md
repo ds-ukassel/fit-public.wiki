@@ -34,7 +34,17 @@ Es folgt eine "Schnellübersicht" über die Ordnerstruktur des Fit-Frontend Proj
         
         - **\services**
         Enthält eine Vielzahl an Unterordnern, jeder mit einem einzelnen Service. Diese sind nach Best-Practice[^2] aufgebaut und spiegeln die jeweilige API-Schnittstellen des Backends wider. Die API ist als RESTful-API basierend auf den Datenbankentitäten organisiert.
-    - **\modules**
+    - **\modules**  
+    Enthält die eigentliche Funktionalität der Anwendung. Die Module umfassen die einzelnen Bereiche der Anwendung, welche durch bestimmte Routen voneinander unterteilt werden. Drei bestimmte Routen werden dabei bereits in der `app-routing.module.ts` festgelegt. Diese sind: `/home`, `/contact` und `/privacy`. Diese hierzu gehörigen Components sind nicht unter **\modules**, sondern unter **\core** bzw. **\core\components** zu finden.
+        - **\admin**  
+        Umfasst alle Routen, die mit `/admin` beginnen... (oder so ähnlich. Weiter mit Übersicht der Funktionen und Verweis zur OBERFLÄCHE Sektion für Details) 
+        - **\archive**
+        - **\author**
+        - **\catalog**
+        - **\settings**
+        - **\statistics**
+        - **\subadmin**
+
     - **\shared**  
     Dieser Abschnitt ist Sammelplatz aller Elemente, die über die gesammte Anwendung genutzt werden. Dies Umfasst zum Beispiel das Datenmodel und wiederverwendbare Oberflächenkomponenten.
         - **\components**  
