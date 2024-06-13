@@ -66,3 +66,21 @@ Es folgt eine "Schnellübersicht" über die Ordnerstruktur des Fit-Frontend Proj
 ***
 
 # Model
+In diesem Abschnitt sollen die Modelobjekte des Frontends vorgestellt und wenn nötig, deren Nutzen erläuter werden. Diese können bei Erstellung entweder sofort abgesendet oder geplant werden.
+
+### AdminMail
+Adminmails können nur von Admins (nicht von Subadmins) erstellt werden, um wichtige Informationen an **alle** Nutzer des FITs zu versenden. 
+
+```ts
+AdminMail {
+  _id?: string;         // MongoID
+  title: string;        // Title of the mail
+  text: string;         // Content of the mail
+  createdBy: string;    // Plain ID of the User
+  createdByUser?: User; // Optional populated user object
+  sent?: boolean;       // Indicator that the mail was submitted
+  plannedFor?: Date;    // Submission date-time for the mail
+}
+```
+ Das `AdminMail` Schema wird (wie alle anderen Schemas der Anwendung) gleichzeitig auch für sämtliche Variationen genutzt, die normalerweile eigene interfaces darstellen (z.B. Partials oder Aggregated Versionen). Der `?` Operator kennzeichnet hierbei die Felder, die nicht immer angegeben werden oder Felder, die nicht immer aggregiert sind.
+
