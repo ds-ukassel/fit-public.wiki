@@ -66,10 +66,10 @@ Es folgt eine "Schnellübersicht" über die Ordnerstruktur des Fit-Frontend Proj
 ***
 
 # Model
-In diesem Abschnitt sollen die Modelobjekte des Frontends vorgestellt und wenn nötig, deren Nutzen erläuter werden. Diese können bei Erstellung entweder sofort abgesendet oder geplant werden.
+In diesem Abschnitt sollen die Modelobjekte des Frontends vorgestellt und wenn nötig, deren Nutzen erläuter werden.
 
 ### AdminMail
-Adminmails können nur von Admins (nicht von Subadmins) erstellt werden, um wichtige Informationen an **alle** Nutzer des FITs zu versenden. 
+Adminmails können nur von Admins (nicht von Subadmins) erstellt werden, um wichtige Informationen an **alle** Nutzer des FITs zu versenden. Diese können bei Erstellung entweder sofort abgesendet oder werden.
 
 ```ts
 AdminMail {
@@ -84,3 +84,31 @@ AdminMail {
 ```
  Das `AdminMail` Schema wird (wie alle anderen Schemas der Anwendung) gleichzeitig auch für sämtliche Variationen genutzt, die normalerweile eigene interfaces darstellen (z.B. Partials oder Aggregated Versionen). Der `?` Operator kennzeichnet hierbei die Felder, die nicht immer angegeben werden oder Felder, die nicht immer aggregiert sind.
 
+
+### Article
+```ts
+Article {
+  _id: string;                          // MongoID
+  title: string;                        // Title of the article
+  shortDescription: string;             // Short description of the article
+  description: string;                  // Full description of the article
+  links: string[];                      // References for the articles content
+  updated_at?: Date;                    // Update timestamp set in backend
+  institutionRestrictions?: string[];   // Optional List of target institut
+  federalStateRestrictions?: string[];  // Optional List of target states
+  subjectAreas?: Topic[];               // Specification of subject area
+  topics?: Topic[];                     // Specification of included topics
+  registerForm?: string;                // Form of registration
+  registerDate?: Date;                  // Due date for given registration
+  validDate?: Date;                     // Optional expiration date
+  permanentFlag?: boolean;              // Optional permanency indicator
+  author?: User;                        // Optional populated article author
+  authorId?: string;                    // Author id (don't know why optional)
+  englishLinks?: string[];              // Optional english-language references
+}
+```
+- `institutionRestrictions` legt fest das, nur Nutzer der festgelegten Institute den Artikel einsehen können. Bei leerer Liste können alle Nutzer darauf zugreifen.  
+- `federalStateRestrictions` legt dest das, nur Nutzer der festgelegten Bundesländer den Artikel einsehen können. Bei leerer Liste können alle Nutzer darauf zugreifen.  
+- `registerForm` beschreibt die Art der Registrierung für den beschriebenen Inhalt des Artikels. Beispiele hierfür sind "Anträge", "Veranstaltungsanmeldung" etc.  
+- `validDate` sagt aus, wie lange die Informationen des Artikels gültig sind. Dies kann beim Erstellen eines Artikels festgelegt werden. Artikel mit "abgelaufener" Gültigkeit werden bei der Übersicht ausgeblendet.  
+- `permanentFlag` bildet das Gegenstück zu `validDate`. Ist dieser gesetzt, wird der Artikel immer in der Übersicht angezeigt.
