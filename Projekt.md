@@ -86,6 +86,8 @@ AdminMail {
 
 
 ### Article
+Artikel sind der Hauptinhalt der FIT Anwendung. Diese werden per Newsletter-Email an die Nutzer gesendet, wenn deren angegebenen Interessen mit der den Angaben im Artikel übereinstimmen.
+
 ```ts
 Article {
   _id: string;                          // MongoID
@@ -112,3 +114,14 @@ Article {
 - `registerForm` beschreibt die Art der Registrierung für den beschriebenen Inhalt des Artikels. Beispiele hierfür sind "Anträge", "Veranstaltungsanmeldung" etc.  
 - `validDate` sagt aus, wie lange die Informationen des Artikels gültig sind. Dies kann beim Erstellen eines Artikels festgelegt werden. Artikel mit "abgelaufener" Gültigkeit werden bei der Übersicht ausgeblendet.  
 - `permanentFlag` bildet das Gegenstück zu `validDate`. Ist dieser gesetzt, wird der Artikel immer in der Übersicht angezeigt.
+
+### (View)Contact
+Kontakte sind ein Unterobjekt der Institute (`institute.model.ts`). Da Kontakte eine eigene Übersicht und API-Endpunkt besitzen, wurden ViewContacts angelegt, um als eigenständiges DTO genutzt werden zu können.
+```ts
+ViewContact {
+  name: string;
+  email: string;
+  phone: string;
+  institution: string;
+}
+```
