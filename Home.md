@@ -5,3 +5,12 @@ Welcome to the fit-public wiki!
 ## Entstehungsgeschichte
 
 ## Nutzergruppen
+Die Anwendung teilt ihr Nutzer in 4 wesendliche Gruppen auf. Jede Gruppe behält dabei die Rechte der vorangegangen und erhält die hier beschriebene Erweiterung.
+
+- **User** sind alle Nutzer automatisch nach Registrierung. Ein User kann Artikel, die seiner Institution oder Bundesland zugeordet sind einsehen. Darüber hinnaus kann jeder Nutzer beliebig viele Interessensgebiete festlegen, zu denen er/sie zu einem gewählten Wochentag einen Newsletter per Mail erhält. Der Newsletter beinhaltet alle Artikel des Interessensgebietes, welche seit dem letzten Erhalt des Newsletters im FIT veröffentlicht wurden.
+
+- **Author** sind Nutzer, die in der Lage sind Artikel und interne Mitteilungen zu verfassen. Ebenfalls können sie Artikel, welche zu ihrem Institut zugeordnet sind, bearbeiten.
+
+- **Sub-Admin** sind Nutzer, die Daten ihres eigenen Institutes verwalten können. Zum einen zählt hierzu die Einsicht der Statistiken des Instituts (z.B. Nutzer pro Jahr). Zum anderen können diese die Stammdaten ihres Institutes bearbeiten und die internen Mitteilungen aller Authoren ihres Instituts einsehen sowie bearbeiten.
+
+- **Admin** sind Nutzer, die vollen Featureumfang haben. Sie können die platformweiten Statistiken einsehen. Sie können die Anwendungsstammdaten wie Kathegorien, Fachrichtungen und Institute bearbeiten. Sie haben vollen Zugriff auf die Daten anderer Nutzer und sind in der Lage Admin-Mails zu versenden.
