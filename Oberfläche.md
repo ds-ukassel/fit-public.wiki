@@ -1,0 +1,1 @@
+Hier werden Bilder eingefügt und an diesen die Features der Anwendung erläutert
