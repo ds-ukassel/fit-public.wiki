@@ -1,71 +1,71 @@
-In diesem Abschnitt sollen die Funktionalitäten der Anwendung anhand ihrer Oberfläche erläutert werden. Für den Fall, dass sich eine Ansicht zwischen den Nutzergruppen unterscheidet, wird deutlich gemacht, welche Elemente, für welche Nutzergruppe sichtbar sind. Beim einfügen von Bildern wird darauf geachtet, dass diese die Höche von 450pt nicht übersteigen.
+In diesem Abschnitt sollen die Funktionalitäten der Anwendung anhand ihrer Oberfläche erläutert werden. Für den Fall, dass sich eine Ansicht zwischen den Nutzergruppen unterscheidet, wird deutlich gemacht, welche Elemente für welche Nutzergruppe sichtbar sind. Beim Einfügen von Bildern wird darauf geachtet, dass diese die Höhe von 450pt nicht übersteigen.
 
 # Registrierung
 Im ersten Abschnitt wird der Ablauf einer Registrierung beschrieben.
 
 ## Login
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/login_view.png|alt=login]]  
-Dies ist die Anmeldemaske des FIT. Diese nimmt standardmäßig Emailadresse und Passwort eines Nutzers entgegen sollte bereits ein Account bestehen. Über den Button "Noch kein FIT-Abo? Hier registrieren" gelangt man zur Registriegunsmaske.
+Dies ist die Anmeldemaske des FIT. Diese nimmt standardmäßig E-Mail-Adresse und Passwort eines Nutzers entgegen, sollte bereits ein Account bestehen. Über den Button "Noch kein FIT-Abo? Hier registrieren" gelangt man zur Registrierungsmaske.
 
 ## Register
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/register_view.png|alt=register]]  
-Für die Registreirung im FIT-System werden **Email**, **Vornamen**, **Nachname** sowie ein **Passwort** benötigt. Sind alle Angaben valide, muss dar über hinnaus die folgende Datenschutzerklärung bestätigt werden.  
+Für die Registrierung im FIT-System werden **Email**, **Vorname**, **Nachname** sowie ein **Passwort** benötigt. Sind alle Angaben valide, muss darüber hinaus die folgende Datenschutzerklärung bestätigt werden.  
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/dsgvo_view.png|alt=dsgvo]]  
-Daraufhin wird der Nutzer darüber informiert, das er/sie zum Abschluss (des ersten Schrittes) der Registrierung die angegebene Emailadresse verifizieren muss. Nach bestätigen der Emailadresse werden Nutzer zu folgender Oberfläche geleitet.  
+Daraufhin wird der Nutzer darüber informiert, das er/sie zum Abschluss (des ersten Schrittes) der Registrierung die angegebene E-Mail-Adresse verifizieren muss. Nach Bestätigen der E-Mail-Adresse werden die Nutzer zu folgender Oberfläche geleitet.  
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/register_finish_view.png|alt=register_finish]]  
-In dieser Ansicht werden die letzten Angaben der Nutzer abgefragt. **Ohne diese kann die App nicht genutzt werden**. Daher wird bei jeder Anmeldung zunächst diese Ansicht angezeigt, bis die gefragten Daten eingegeben wurden. Optionale Angaben sind hier das Geschlecht, der Titel und das Department der Nutzer. Die Auswahl des Departments (siehe <1>) ist dabei erst sichtbar, wenn ein Institute ausgewählt wurde.
+In dieser Ansicht werden die letzten Angaben der Nutzer abgefragt. **Ohne diese kann die App nicht genutzt werden**. Daher wird bei jeder Anmeldung zunächst diese Ansicht angezeigt, bis die gefragten Daten eingegeben wurden. Optionale Angaben sind hier das Geschlecht, der Titel und das Department der Nutzer. Die Auswahl des Departments (siehe <1>) ist dabei erst sichtbar, wenn eine Institution ausgewählt wurde.
 
 **Pflichtfelder**  
-sind hier **Statusgruppe** (z.B. Professor oder Student), **Institut** (z.B. Universität Kassel). Diese beiden Angaben können später angepasst werden.  
-Weiterhin müssen hier bereits die Angaben zum Newsletter gemacht werden, um die Registreirung zu finalisieren. Dazu muss zunächst eien **Kathegorie**, dann eine **Fachrichtung** und zuletzt ein **Wochentag** ausgewählt werden. Diese bestimmen Inhalt und Zeitpunkt des Newsletters. Alle 3 Angaben lassen eine Mehrfachauswahl zu. Wurden alle Angaben korrekt getätigt, so wird folgende Meldung angezeigt und die Registrierung ist abgeschlossen.  
+sind hier **Statusgruppe** (z.B. Professor oder Student) und **Institution** (z.B. Universität Kassel). Diese beiden Angaben können später angepasst werden.  
+Weiterhin müssen hier bereits die Angaben zum Newsletter gemacht werden, um die Registrierung zu finalisieren. Dazu muss zunächst eine **Kategorie**, dann eine **Fachrichtung** und zuletzt ein **Wochentag** ausgewählt werden. Diese bestimmen Inhalt und Zeitpunkt des Newsletters. Alle drei Angaben lassen eine Mehrfachauswahl zu. Wurden alle Angaben korrekt getätigt, so wird folgende Meldung angezeigt und die Registrierung ist abgeschlossen.  
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/register_success_view.png|alt=register_success]]   
 
 # Nutzung
 
 ## Landingpage (`/home`)
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/home_view.png|alt=home]]  
-Nach regulärem Login ist dies die Startseite der Anwendung für jeden Nutzer. Diese besteht aus 3 wesentlichen Bereichen. Der zentrale Bereich der Schnellübersicht ist hier gerkürzt um den Footer besser anzeigen zu können. Im Verlauf der Beschreibung werden die in der Abbildung enthaltenen lila Ziffern referenziert. Diese sind nicht Teil der Oberfläche, sondern nur für diese Erklärungen eingefügt worden.
+Nach regulärem Login ist dies die Startseite der Anwendung für jeden Nutzer. Diese besteht aus drei wesentlichen Bereichen. Der zentrale Bereich der Schnellübersicht ist hier gekürzt, um den Footer besser anzeigen zu können. Im Verlauf der Beschreibung werden die in der Abbildung enthaltenen lila Ziffern referenziert. Diese sind nicht Teil der Oberfläche, sondern nur für diese Erklärungen eingefügt worden.
 
 ### Navbar  
-Am oberen Rand ist die Navbar der Anwednung zu sehen. Diese wird je nach Nutzergruppe der NutzerInnen um Auswahlmöglichkeiten erweitert.  
+Am oberen Rand ist die Navbar der Anwendung zu sehen. Diese wird je nach Nutzergruppe der NutzerInnen um weitere Schaltflächen erweitert.  
 **Grundfunktionen**
-- `Home` leitet auf die Startseite (also die Ansicht hier) 
-- `Kathegorie` leitet auf eine Listenansicht aller Kategorien. Nach Auswahl einer dieser können Nutzer die darin enthaltenen Artikel einsehen (sofern sie Zugriff auf diesen haben) 
-- `Archiv` leitet auf eine Listenansicht aller Kategorien. Nach Auswahl einer dieser können Nutzer die darin enthaltenen **archivierten** Artikel einsehen (TODO PRÜFEN)  
-- `Einstellungen` leitet auf die Daten des eigenen Nutzers weiter. Hier können persöhnliche Angaben und die Newslettereinstellungen bearbeitet werden.
+- `Home` leitet auf die Startseite (also die bereits hier zu sehende Ansicht) 
+- `Kategorie` leitet auf eine Listenansicht aller Kategorien. Nach Auswahl einer dieser, können Nutzer die darin enthaltenen Artikel einsehen (sofern sie Zugriff auf diesen haben) 
+- `Archiv` leitet auf eine Listenansicht aller Kategorien. Nach Auswahl einer dieser, können Nutzer die darin enthaltenen **archivierten** Artikel einsehen (TODO PRÜFEN)  
+- `Einstellungen` leitet auf die Daten des eigenen Nutzers weiter. Hier können persönliche Angaben und die Newslettereinstellungen bearbeitet werden.
 - `Kontakt` leitet auf eine Ansicht mit (einer einzigen) Kontaktmöglichkeit bei Problemen aller Art.
-- `Artikelsuche` sucht den gegebenen Beriff in sämtlichen Daten aller Artikel (Titel, Berschreibung, Links etc.) und wechselt zu einer Auflistung dieser (selbe Ansicht wie nach Kategorieasuwahl).
-- `Logout`-Button logt den Nutzer aus.
+- `Artikelsuche` sucht den gegebenen Begriff in sämtlichen Daten aller Artikel (Titel, Beschreibung, Links etc.) und wechselt zu einer Auflistung dieser (selbe Ansicht wie nach Kategorieauswahl).
+- `Logout`-Button loggt den Nutzer aus.
 
 **Author** Erweiterung (blau)
 - `Publizieren`: Besitzt die Auswahlmöglichkeiten **Artikel** und **Interne Mitteilungen**. Unter diesen können die jeweiligen Entitäten angelegt werden.
 
 **Subadmin** Erweiterung (grün)
-- `Administartion`: Besitzt die Auswahlmöglichkeiten **Institute verwalten** und **Interne Mitteilungen verwalten**. Unter diesen können die jeweiligen Entitäten bewarbeitet werden, auch wenn diese nicht vom Nutzer selbst angelegt wurden, sondern von einem anderen Nutzer derselben Institution.
+- `Administration`: Besitzt die Auswahlmöglichkeiten **Institute verwalten** und **Interne Mitteilungen verwalten**. Unter diesen können die jeweiligen Entitäten bearbeitet werden, auch wenn diese nicht vom Nutzer selbst angelegt wurden, sondern von einem anderen Nutzer derselben Institution.
 - `Eigene Statistiken`: Hier können Statistiken über Nutzer und Artikel des eigenen Institutes eingesehen werden.
 
 **Admin** Erweiterung (rot)
-- `Alle Statistiken`: Besitzt die Auswahlmöglichkeiten **Artikel** und **Nutzer**. Unter diesen können Anwendungsweite Statistiken zu den jeweiligen Entitäten eingesehen werden.
-- `Adminbereich`: Besitzt die Auswahlmöglichkeiten **Kategorien**, **Artikel**, **Fachrichtungen**, **Institutionen**, **Nutzer**, **Kontaktpersonen** und **Admin-Mail**. Unter diesen können die Stammdaten der jeweiligen Enitäten eingesehen und bearbeitet werden. Ausnahme bildet der Punkt **Admin-Mail**. Hier können Email Nachrichten verfasst und versendet werden die an alle Admin Nutzer der Anwendung erreichen sollen.
+- `Alle Statistiken`: Besitzt die Auswahlmöglichkeiten **Artikel** und **Nutzer**. Unter diesen können anwendungsweite Statistiken zu den jeweiligen Entitäten eingesehen werden.
+- `Adminbereich`: Besitzt die Auswahlmöglichkeiten **Kategorien**, **Artikel**, **Fachrichtungen**, **Institutionen**, **Nutzer**, **Kontaktpersonen** und **Admin-Mail**. Unter diesen können die Stammdaten der jeweiligen Entitäten eingesehen und bearbeitet werden. Ausnahme bildet der Punkt **Admin-Mail**. Hier können E-Mail-Nachrichten verfasst und versendet werden, die alle Admin-Nutzer der Anwendung erreichen sollen.
 
 ### Schnellübersicht
-Die Schnellübersich der Landingpage stellt 3 seperate Listen dar, welche nach dem Login einen Eindruck der aktuellen Veränderungen wiederspiegeln soll. Diese Listen sind von links nach rechts
+Die Schnellübersicht der Landingpage stellt drei separate Listen dar, welche nach dem Login einen Eindruck der aktuellen Veränderungen widerspiegeln soll. Diese Listen sind von links nach rechts
 - **(1)** `neuste Artikel`: Hier werden die 14 neusten Artikel angezeigt, welche der Nutzer nach den für ihn geltenden Bedingungen einsehen kann.
-- **(2)** `nächste Fristen`: Hier werden die 14 Artikel angezeigt deren Ablauffrist als nächstes erreicht werden.
-- **(3)** `Lesezeichen`: Hier werden die Artikel (mit Beschreibung und Ablaufdatum) angezeigt welche der Nutzer als Favoriten markiert hat.
+- **(2)** `nächste Fristen`: Hier werden die 14 Artikel angezeigt, deren Ablauffrist als nächstes erreicht werden.
+- **(3)** `Lesezeichen`: Hier werden die Artikel (mit Beschreibung und Ablaufdatum) angezeigt, welche der Nutzer als Favoriten markiert hat.
 
 ### Footer (4)
-Befindet sich auf jeder Seite der FIT Anwendung. Neben einer E-Mailadresse für Rückfragen können über einen intergrieten Link die Datenschutzbestimmungen der Anwendung eingesehen werden.
+Befindet sich auf jeder Seite der FIT-Anwendung. Neben einer E-Mail-Adresse für Rückfragen können über einen integrierten Link die Datenschutzbestimmungen der Anwendung eingesehen werden.
 
 ## Settings (`/settings`)
 Enthält die Auswahlmöglichkeiten **Profil** und **Newsletter** und lässt den Nutzer seine eigenen Stammdaten anpassen.
 
 ### Profil (`/settings/profile`)
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/settings_profile_view.png|alt=settings_profile_view]]  
-In der obigen Ansicht können die Stammdatend es eigenen Nutzers geändert werden. Dies folgen den Regeln wir auch schon bei der [Registrierung](https://github.com/sekassel-research/fit-frontend/wiki/Oberfl%C3%A4che#register). Darüber existieren hier die beiden Buttons `Passwort ändern` und `Account löschen`. Account löschen bewirkt nach einer weiteren Bestätigung in einem Model genau das, was es aussagt.
+In der obigen Ansicht können die Stammdaten des eigenen Nutzers geändert werden. Dies folgt den Regeln wie auch schon bei der [Registrierung](https://github.com/sekassel-research/fit-frontend/wiki/Oberfl%C3%A4che#register). Darüber hinaus existieren hier die beiden Buttons `Passwort ändern` und `Account löschen`. Account löschen bewirkt nach einer weiteren Bestätigung in einem Modal genau das, was es aussagt.
 Klickt man auf Passwort ändern, wird folgendes Modal aufgerufen:  
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/update_password_view.png|alt=update_password_view]]  
-Dieses Modal weißt den Nutzer vor der tatsächlichen Änderung des Passwortes darauf hin, dass nach betreten der Passwortänderung diese nicht verlassen werden kann ohne das ein neues Passwort gesetzt wurde. Wir versucht die Anwendung neu zu laden, wird ebenfalls auf folgende Ansicht weitergeleitet:  
+Dieses Modal weist den Nutzer vor der tatsächlichen Änderung des Passwortes darauf hin, dass nach Betreten der Passwortänderung diese nicht verlassen werden kann, ohne dass ein neues Passwort gesetzt wurde. Wird versucht, die Anwendung neu zu laden, wird ebenfalls auf folgende Ansicht weitergeleitet:  
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/new_password_view.png|alt=new_password_view]]  
 In dieser Ansicht, welche Teil von Keycloak selbst ist, kann das neu gewählte Passwort gesetzt werden.
 
