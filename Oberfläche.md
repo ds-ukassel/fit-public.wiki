@@ -62,8 +62,13 @@ Enthält die Auswahlmöglichkeiten **Profil** und **Newsletter** und lässt den 
 
 ### Profil (`/settings/profile`)
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/settings_profile_view.png|alt=settings_profile_view]]  
+In der obigen Ansicht können die Stammdatend es eigenen Nutzers geändert werden. Dies folgen den Regeln wir auch schon bei der [Registrierung](https://github.com/sekassel-research/fit-frontend/wiki/Oberfl%C3%A4che#register). Darüber existieren hier die beiden Buttons `Passwort ändern` und `Account löschen`. Account löschen bewirkt nach einer weiteren Bestätigung in einem Model genau das, was es aussagt.
+Klickt man auf Passwort ändern, wird folgendes Modal aufgerufen:  
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/update_password_view.png|alt=update_password_view]]  
+Dieses Modal weißt den Nutzer vor der tatsächlichen Änderung des Passwortes darauf hin, dass nach betreten der Passwortänderung diese nicht verlassen werden kann ohne das ein neues Passwort gesetzt wurde. Wir versucht die Anwendung neu zu laden, wird ebenfalls auf folgende Ansicht weitergeleitet:  
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/new_password_view.png|alt=new_password_view]]  
+In dieser Ansicht, welche Teil von Keycloak selbst ist, kann das neu gewählte Passwort gesetzt werden.
+
 ### Newsletter (`/settings/newsletter`)
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/settings_newsletter_view.png|alt=settings_newsletter_view]]  
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/cancel_newsletter_view.png|alt=cancel_newsletter_view]]
