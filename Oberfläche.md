@@ -24,7 +24,7 @@ Weiterhin müssen hier bereits die Angaben zum Newsletter gemacht werden, um die
 
 ## Landingpage (`/home`)
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/home_view.png|alt=home]]  
-Nach regulärem Login ist dies die Startseite der Anwendung für jeden Nutzer. Diese besteht aus 3 wesentlichen Bereichen.
+Nach regulärem Login ist dies die Startseite der Anwendung für jeden Nutzer. Diese besteht aus 3 wesentlichen Bereichen. Der zentrale Bereich der Schnellübersicht ist hier gerkürzt um den Footer besser anzeigen zu können. Im Verlauf der Beschreibung werden die in der Abbildung enthaltenen lila Ziffern referenziert. Diese sind nicht Teil der Oberfläche, sondern nur für diese Erklärungen eingefügt worden.
 
 ### Navbar  
 Am oberen Rand ist die Navbar der Anwednung zu sehen. Diese wird je nach Nutzergruppe der NutzerInnen um Auswahlmöglichkeiten erweitert.  
@@ -49,5 +49,10 @@ Am oberen Rand ist die Navbar der Anwednung zu sehen. Diese wird je nach Nutzerg
 - `Adminbereich`: Besitzt die Auswahlmöglichkeiten **Kategorien**, **Artikel**, **Fachrichtungen**, **Institutionen**, **Nutzer**, **Kontaktpersonen** und **Admin-Mail**. Unter diesen können die Stammdaten der jeweiligen Enitäten eingesehen und bearbeitet werden. Ausnahme bildet der Punkt **Admin-Mail**. Hier können Email Nachrichten verfasst und versendet werden die an alle Admin Nutzer der Anwendung erreichen sollen.
 
 ### Schnellübersicht
+Die Schnellübersich der Landingpage stellt 3 seperate Listen dar, welche nach dem Login einen Eindruck der aktuellen Veränderungen wiederspiegeln soll. Diese Listen sind von links nach rechts
+- **(1)** `neuste Artikel`: Hier werden die 14 neusten Artikel angezeigt, welche der Nutzer nach den für ihn geltenden Bedingungen einsehen kann.
+- **(2)** `nächste Fristen`: Hier werden die 14 Artikel angezeigt deren Ablauffrist als nächstes erreicht werden.
+- **(3)** `Lesezeichen`: Hier werden die Artikel (mit Beschreibung und Ablaufdatum) angezeigt welche der Nutzer als Favoriten markiert hat.
 
-### Footer
+### Footer (4)
+Befindet sich auf jeder Seite der FIT Anwendung. Neben einer E-Mailadresse für Rückfragen können über einen intergrieten Link die Datenschutzbestimmungen der Anwendung eingesehen werden.
