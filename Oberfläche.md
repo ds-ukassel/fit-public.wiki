@@ -56,3 +56,14 @@ Die Schnellübersich der Landingpage stellt 3 seperate Listen dar, welche nach d
 
 ### Footer (4)
 Befindet sich auf jeder Seite der FIT Anwendung. Neben einer E-Mailadresse für Rückfragen können über einen intergrieten Link die Datenschutzbestimmungen der Anwendung eingesehen werden.
+
+## Settings (`/settings`)
+Enthält die Auswahlmöglichkeiten **Profil** und **Newsletter** und lässt den Nutzer seine eigenen Stammdaten anpassen.
+
+### Profil (`/settings/profile`)
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/settings_profile_view.png|alt=settings_profile_view]]  
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/update_password_view.png|alt=update_password_view]]  
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/new_password_view.png|alt=new_password_view]]  
+### Newsletter (`/settings/newsletter`)
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/settings_newsletter_view.png|alt=settings_newsletter_view]]  
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/cancel_newsletter_view.png|alt=cancel_newsletter_view]]
