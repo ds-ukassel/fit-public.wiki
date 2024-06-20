@@ -4,36 +4,36 @@ Hier eine Kurzübersicht über die wichtigsten Dependencies des Projektes.
 | Package                | Version   | Nutzen   |
 | ---------------------- | --------: | ----- |
 | Angular                | v16.02.12 | Haupt-Framework |
-| angular-ex/semantic-ui | v16.1.1   | UI Framework |
+| angular-ex/semantic-ui | v16.1.1   | UI-Framework |
 | Typescript             | v4.9.3    | Programmiersprache |
 | keycloak-js            | v21.1.2   | Authentifizierungsservice |
-| keycloak-angular       | v14.2.0   | Keycloak Wrapper für Angular |
-| ckeditor               | v41.3.1   | Texteditor für Artikel und weiter Nutzereingaben |
+| keycloak-angular       | v14.2.0   | Keycloak-Wrapper für Angular |
+| ckeditor               | v41.3.1   | Texteditor für Artikel und weitere Nutzereingaben |
 | chart.js               | v4.4.2    | Diagramme zur Übersicht über Nutzergruppen, Artikelzahlen usw. |
-| ng2-charts             | v5.0.4    | chart.js Wrapper für Angular |
+| ng2-charts             | v5.0.4    | chart.js-Wrapper für Angular |
 
 # Struktur
-Es folgt eine "Schnellübersicht" über die Ordnerstruktur des Fit-Frontend Projektes.
+Es folgt eine "Schnellübersicht" über die Ordnerstruktur des Fit-Frontend-Projektes.
 
 - **\app**
     - **\config**  
-    Enthällt eine Liste an Key-Value-Paar-Objekten die vorranging die Nutzerrollen (siehe Keycloak) beinhalten.
+    Enthält eine Liste an Key-Value-Paar-Objekten die vorrangig die Nutzerrollen (siehe Keycloak) beinhalten.
 
     - **\core**  
-    Dieser Abschnitt ist der Sammelplatz für alle technischen Strukturen die entweder genutzt werden, um mit Schnittstellen anderer Services zu kommunizieren (`serive`, `guard`) oder anwendungsübergreifende Kontrollmechanismen bereitzustellen (`guard`, `interceptor`, `models` und Hilfsstrukturen). In diesem Projekt zählen ebenfalls einige Oberflächenelemte dazu (siehe `components`).
+    Dieser Abschnitt ist der Sammelplatz für alle technischen Strukturen die entweder genutzt werden, um mit Schnittstellen anderer Services zu kommunizieren (`serive`, `guard`) oder anwendungsübergreifende Kontrollmechanismen bereitzustellen (`guard`, `interceptor`, `models` und Hilfsstrukturen). In diesem Projekt zählen ebenfalls einige Oberflächenelemente dazu (siehe `components`).
        - **\auth**  
-        Enthält die `auth.guard.ts`. Der Guard bildet die Hauptkomponente welche die Authentifizierung mit Keycloak händelt und überprüft ebenfalls die Zugriffsrechte für die unterschiedlichen Bereiche der Anwendung überprüft.
+        Enthält die `auth.guard.ts`. Der Guard bildet die Hauptkomponente, welche die Authentifizierung mit Keycloak händelt und überprüft ebenfalls die Zugriffsrechte für die unterschiedlichen Bereiche der Anwendung.
 
         - **\components**  
-        Enthält einige Components die als zentrale Strukturen der Anwendung zum Einsatz kommen. Dies sind zum einen die `contact` und `footer` Komponenten, welche wie `privacy` auschließlich statischen Text zu jeweils Kontaktdaten und der darstellen des Pagefooters enthalten.  
-        Die Komponente `navigation-bar` beinhalten die Navigationsleiste und wird in der `app.component.html` referenziert.  
+        Enthält einige Components, die als zentrale Strukturen der Anwendung zum Einsatz kommen. Dies sind zum einen die `contact` und `footer` Komponenten, welche wie `privacy` ausschließlich statischen Text zu jeweils Kontaktdaten und der Darstellung des Pagefooters enthalten.  
+        Die Komponente `navigation-bar` beinhaltet die Navigationsleiste und wird in der `app.component.html` referenziert.  
         Die Komponente `home` beinhaltet die Landingpage der Anwendung und wird als Route in der `app-routing.module.ts` referenziert.
 
         - **\privacy**  
-        Enthält eine einzelne Component. Diese beinhaltet die Datenschutzerklärung[^1] des FITs in der `.html`-Datei als (semi-)plain-text.
+        Enthält eine einzelne Component. Diese beinhaltet die Datenschutzerklärung[^1] des FITs in der `.html`-Datei als (Semi-)Plain-Text.
         
         - **\services**
-        Enthält eine Vielzahl an Unterordnern, jeder mit einem einzelnen Service. Diese sind nach Best-Practice[^2] aufgebaut und spiegeln die jeweilige API-Schnittstellen des Backends wider. Die API ist als RESTful-API basierend auf den Datenbankentitäten organisiert.
+        Enthält eine Vielzahl an Unterordnern, jeder mit einem einzelnen Service. Diese sind nach Best-Practice[^2] aufgebaut und spiegeln die jeweilige API-Schnittstellen des Backends wider. Die API ist als RESTful-API basierend auf den Datenbank-Entitäten organisiert.
     - **\modules**  
     Enthält die eigentliche Funktionalität der Anwendung. Die Module umfassen die einzelnen Bereiche der Anwendung, welche durch bestimmte Routen voneinander unterteilt werden. Drei bestimmte Routen werden dabei bereits in der `app-routing.module.ts` festgelegt. Diese sind: `/home`, `/contact` und `/privacy`. Diese hierzu gehörigen Components sind nicht unter **\modules**, sondern unter **\core** bzw. **\core\components** zu finden.
         - **\admin**  
@@ -46,19 +46,19 @@ Es folgt eine "Schnellübersicht" über die Ordnerstruktur des Fit-Frontend Proj
         - **\subadmin**
 
     - **\shared**  
-    Dieser Abschnitt ist Sammelplatz aller Elemente, die über die gesammte Anwendung genutzt werden. Dies Umfasst zum Beispiel das Datenmodel und wiederverwendbare Oberflächenkomponenten.
+    Dieser Abschnitt ist Sammelplatz aller Elemente, die über die gesamte Anwendung genutzt werden. Dies umfasst zum Beispiel das Datenmodell und wiederverwendbare Oberflächenkomponenten.
         - **\components**  
         Enthält eine Vielzahl an Angular-Components die in den Modulen der Anwendung verwendet werden. Diese sind hier eingeordnet, anstelle eines Unterordners eines Moduls, da sie in mehr als einem Hauptmodul (z.B. `modules/admin` etc.) Verwendung finden. Mit der Verallgemeinerung dieser Komponenten wird sichergestellt, dass das Verhalten einzelner Oberflächenelemente wiedererkennbar und konsistent für den Nutzer ist.
         - **\constants**  
-        Enthält mehrere Datein die, wie der Name vermuten lässt, konstante Werte enthalten, die in der gesamten Anwendung genutzt werden. Erwähnenswert ist hier, das eine dieser Datein die Basisrouten für die RESTfull API des Backends enthällt (`URLs.constants.ts`).
+        Enthält mehrere Dateien die, wie der Name vermuten lässt, konstante Werte enthalten, die in der gesamten Anwendung genutzt werden. Erwähnenswert ist hier, dass eine dieser Dateien die Basisrouten für die RESTfull API des Backends enthält (`URLs.constants.ts`).
         - **\directives**  
-        Enthält eine Angular-Directive mit deren Hilfe die Validierung von E-Mail-Adressen bei manueller Nutzereingabe überpfrüft wird. 
+        Enthält eine Angular-Directive mit deren Hilfe die Validierung von E-Mail-Adressen bei manueller Nutzereingabe überprüft wird. 
         - **\models**
         Enthält die Datenbank-Entitäten der Anwendung. Diese sind `admin-mail`, `article`, `institutions`, `internal-message`, `topic`, `users`. Für eine tiefergehende Erklärung siehe den Abschnitt [Model](https://github.com/sekassel-research/fit-frontend/wiki/Projekt#model)
             - **http-params**  
-            Enthält die DTO-Objekte die für die HTTP-Kommunikation mit dem Backend genutzt werden. Für jede Modelentität existiert ein entsprechendes DTO (z.B `user.model.ts` -> `userHttpParameterDTO.interface.ts`)
+            Enthält die DTO-Objekte, die für die HTTP-Kommunikation mit dem Backend genutzt werden. Für jede Modell-Entität existiert ein entsprechendes DTO (z.B `user.model.ts` -> `userHttpParameterDTO.interface.ts`)
         - **\utils**  
-        Enthält eine einzelne Datei mit dem Namen `monday.helper.ts` (Brauchen wir nicht alle ein bisschen Hilfe an Montagen?). Diese berechnet den nächst möglichen Montag, um interne Nachrichten zu versenden.
+        Enthält eine einzelne Datei mit dem Namen `monday.helper.ts` (Brauchen wir nicht alle ein bisschen Hilfe an Montagen?). Diese berechnet den nächstmöglichen Montag, um interne Nachrichten zu versenden.
 
 [^1]: DSGVO lässt grüßen.  
 [^2]: vgl. [angular.io/guide/architecture-services](https://v17.angular.io/guide/architecture-services)
@@ -66,10 +66,10 @@ Es folgt eine "Schnellübersicht" über die Ordnerstruktur des Fit-Frontend Proj
 ***
 
 # Model
-In diesem Abschnitt sollen die Modelobjekte des Frontends vorgestellt und wenn nötig, deren Nutzen erläuter werden.
+In diesem Abschnitt sollen die Modell-Objekte des Frontends vorgestellt und wenn nötig, deren Nutzen erläuter werden.
 
 ### AdminMail
-Adminmails können nur von Admins (nicht von Subadmins) erstellt werden, um wichtige Informationen an **alle** Nutzer des FITs zu versenden. Diese können bei Erstellung entweder sofort abgesendet oder werden.
+Admin-Mails können nur von Admins (nicht von Subadmins) erstellt werden, um wichtige Informationen an **alle** Nutzer des FITs zu versenden. Diese können bei Erstellung entweder sofort abgesendet oder gespeichert werden.
 
 ```ts
 AdminMail {
@@ -82,11 +82,11 @@ AdminMail {
   plannedFor?: Date;    // Submission date-time for the mail
 }
 ```
- Das `AdminMail` Schema wird (wie alle anderen Schemas der Anwendung) gleichzeitig auch für sämtliche Variationen genutzt, die normalerweile eigene interfaces darstellen (z.B. Partials oder Aggregated Versionen). Der `?` Operator kennzeichnet hierbei die Felder, die nicht immer angegeben werden oder Felder, die nicht immer aggregiert sind.
+ Das `AdminMail` Schema wird (wie alle anderen Schemas der Anwendung) gleichzeitig auch für sämtliche Variationen genutzt, die normalerweise eigene Interfaces darstellen (z.B. Partials oder Aggregated Versionen). Der `?`-Operator kennzeichnet hierbei die Felder, die nicht immer angegeben werden oder Felder, die nicht immer aggregiert sind.
 
 
 ### Article
-Artikel sind der Hauptinhalt der FIT Anwendung. Diese werden per Newsletter-Email an die Nutzer gesendet, wenn deren angegebenen Interessen mit der den Angaben im Artikel übereinstimmen.
+Artikel sind der Hauptinhalt der FIT Anwendung. Diese werden per Newsletter-Email an die Nutzer gesendet, wenn deren angegebenen Interessen mit den Angaben im Artikel übereinstimmen.
 
 ```ts
 Article {
@@ -96,7 +96,7 @@ Article {
   description: string;                  // Full description of the article
   links: string[];                      // References for the articles content
   updated_at?: Date;                    // Update timestamp set in backend
-  institutionRestrictions?: string[];   // Optional List of target institut
+  institutionRestrictions?: string[];   // Optional List of target institute
   federalStateRestrictions?: string[];  // Optional List of target states
   subjectAreas?: Topic[];               // Specification of subject area
   topics?: Topic[];                     // Specification of included topics
@@ -109,8 +109,8 @@ Article {
   englishLinks?: string[];              // Optional english-language references
 }
 ```
-- `institutionRestrictions` legt fest das, nur Nutzer der festgelegten Institute den Artikel einsehen können. Bei leerer Liste können alle Nutzer darauf zugreifen.  
-- `federalStateRestrictions` legt dest das, nur Nutzer der festgelegten Bundesländer den Artikel einsehen können. Bei leerer Liste können alle Nutzer darauf zugreifen.  
+- `institutionRestrictions` legt fest, dass nur Nutzer der festgelegten Institute den Artikel einsehen können. Bei leerer Liste können alle Nutzer darauf zugreifen.  
+- `federalStateRestrictions` legt fest, dass nur Nutzer der festgelegten Bundesländer den Artikel einsehen können. Bei leerer Liste können alle Nutzer darauf zugreifen.  
 - `registerForm` beschreibt die Art der Registrierung für den beschriebenen Inhalt des Artikels. Beispiele hierfür sind "Anträge", "Veranstaltungsanmeldung" etc.  
 - `validDate` sagt aus, wie lange die Informationen des Artikels gültig sind. Dies kann beim Erstellen eines Artikels festgelegt werden. Artikel mit "abgelaufener" Gültigkeit werden bei der Übersicht ausgeblendet.  
 - `permanentFlag` bildet das Gegenstück zu `validDate`. Ist dieser gesetzt, wird der Artikel immer in der Übersicht angezeigt.
