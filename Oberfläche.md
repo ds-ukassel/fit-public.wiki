@@ -13,7 +13,7 @@ Für die Registrierung im FIT-System werden **Email**, **Vorname**, **Nachname**
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/dsgvo_view.png|alt=dsgvo]]  
 Daraufhin wird der Nutzer darüber informiert, das er/sie zum Abschluss (des ersten Schrittes) der Registrierung die angegebene E-Mail-Adresse verifizieren muss. Nach Bestätigen der E-Mail-Adresse werden die Nutzer zu folgender Oberfläche geleitet.  
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/register_finish_view.png|alt=register_finish]]  
-In dieser Ansicht werden die letzten Angaben der Nutzer abgefragt. **Ohne diese kann die App nicht genutzt werden**. Daher wird bei jeder Anmeldung zunächst diese Ansicht angezeigt, bis die gefragten Daten eingegeben wurden. Optionale Angaben sind hier das Geschlecht, der Titel und das Department der Nutzer. Die Auswahl des Departments (siehe 1️⃣) ist dabei erst sichtbar, wenn eine Institution ausgewählt wurde.
+In dieser Ansicht werden die letzten Angaben der Nutzer abgefragt. **Ohne diese kann die App nicht genutzt werden**. Daher wird bei jeder Anmeldung zunächst diese Ansicht angezeigt, bis die gefragten Daten eingegeben wurden. Optionale Angaben sind hier das Geschlecht, der Titel und das Department der Nutzer. Die Auswahl des Departments (siehe **1️⃣**) ist dabei erst sichtbar, wenn eine Institution ausgewählt wurde.
 
 **Pflichtfelder**  
 sind hier **Statusgruppe** (z.B. Professor oder Student) und **Institution** (z.B. Universität Kassel). Diese beiden Angaben können später angepasst werden.  
@@ -50,8 +50,8 @@ Am oberen Rand ist die Navbar der Anwendung zu sehen. Diese wird je nach Nutzerg
 
 ### Schnellübersicht
 Die Schnellübersicht der Landingpage stellt drei separate Listen dar, welche nach dem Login einen Eindruck der aktuellen Veränderungen widerspiegeln soll. Diese Listen sind von links nach rechts
-- 1️⃣ `neuste Artikel`: Hier werden die 14 neusten Artikel angezeigt, welche der Nutzer nach den für ihn geltenden Bedingungen einsehen kann.
-- 2️⃣ `nächste Fristen`: Hier werden die 14 Artikel angezeigt, deren Ablauffrist als nächstes erreicht werden.
+- **1️⃣** `neuste Artikel`: Hier werden die 14 neusten Artikel angezeigt, welche der Nutzer nach den für ihn geltenden Bedingungen einsehen kann.
+- **2️⃣** `nächste Fristen`: Hier werden die 14 Artikel angezeigt, deren Ablauffrist als nächstes erreicht werden.
 - **3️⃣** `Lesezeichen`: Hier werden die Artikel (mit Beschreibung und Ablaufdatum) angezeigt, welche der Nutzer als Favoriten markiert hat.
 
 ### Footer 4️⃣
@@ -68,7 +68,7 @@ In der obigen Ansicht können die ausstehenden internen Nachrichten eingesehen w
 Zentral in dieser Ansicht ist die Tabelarische darstellung der Nachrichten. Neben einer Checkbox und dem Titel wird in der dritten Spalte angezeigt, ob die Nachricht bereits versendet wurde. Die vierte Spalte zeigt das Datum an, zu welchem die Nachricht versendet werden soll.
 **WICHTIG!:** Interne Nachrichten werden immer am daraufolgenden Montag zum Erstellungsdarum versendet. Dieser wird vom `monday.helper.ts` ([hier](https://github.com/sekassel-research/fit-frontend/blob/master/src/app/core/utils/monday.helper.ts)) berechnet.
 
-Neben der Tabelle gibt es auf dieser Ansicht noch 2 weitere wichtige Funktionen. 1️⃣ Ist ein Kontextmenü mit 3 Optionen. Alle in der Tabelle markierten Mitteilungen können folgenden Aktionen unterzogen werden:
+Neben der Tabelle gibt es auf dieser Ansicht noch 2 weitere wichtige Funktionen. **1️⃣** Ist ein Kontextmenü mit 3 Optionen. Alle in der Tabelle markierten Mitteilungen können folgenden Aktionen unterzogen werden:
 - **Löschen** alle markierten Mitteilungen werden undwiederbringlich gelöscht, ohne die Nachrichten zu versenden.
 - **Versenden** alle markierten Mitteilungen werden für den Versand am nächst möglichen Montag markiert. Bereits versendete Nachrichten können so erneut versendet werden.
 - **Nicht Versenden** alle markierten Mitteilungen werden aus der Versandliste des folgenden Montags ausgetragen. Nicht gesicherte Mitteilungen (also als gesichert markiert) werden damit automatisch gelöscht.
@@ -88,9 +88,9 @@ In dieser Ansicht, welche Teil von Keycloak selbst ist, kann das neu gewählte P
 ### Newsletter (`/settings/newsletter`)
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/settings_newsletter_view.png|alt=settings_newsletter_view]]  
 In der obigen Ansicht können die Newsletter-Einstellungen des Nutzers angepasst werden. Neben den Angaben über das Interessengebiet und den Zeitpunkt des Newsletters können hier zusätzliche Einstellungen getätigt werden.
-- 1️⃣ Zeigt eine Schaltfläche, über die festgelegt wird, das der Nutzer alle Artikel seines Institutes zugesendet bekommt, auch wenn diese nicht in sein angegebenes Interessensgebiet fallen.  
-- 2️⃣ Zeigt eine Schaltfläche, über die festgelegt wird, ob der nutzer interne Mitteilungen empfangen möchte, oder nicht.
-- 3️⃣ Zeigt einen Butten, über den der aktuell eingestellte Newsletter abgemeldet werden kann. Nach betätigung des Buttons öffnet sich folgendes Modal:
+- **1️⃣** Zeigt eine Schaltfläche, über die festgelegt wird, das der Nutzer alle Artikel seines Institutes zugesendet bekommt, auch wenn diese nicht in sein angegebenes Interessensgebiet fallen.  
+- **2️⃣** Zeigt eine Schaltfläche, über die festgelegt wird, ob der nutzer interne Mitteilungen empfangen möchte, oder nicht.
+- **3️⃣** Zeigt einen Butten, über den der aktuell eingestellte Newsletter abgemeldet werden kann. Nach betätigung des Buttons öffnet sich folgendes Modal:
 
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/cancel_newsletter_view.png|alt=cancel_newsletter_view]]  
 Bestätigt der Nutzer das Modal, wird der Newsletter abgemeldet und die Daten zurückgesetzt.
