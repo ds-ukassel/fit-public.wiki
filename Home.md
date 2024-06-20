@@ -16,7 +16,7 @@ Die Anwendung teilt ihr Nutzer in 4 wesendliche Gruppen auf. Jede Gruppe behält
 - **Admin** sind Nutzer, die vollen Featureumfang haben. Sie können die platformweiten Statistiken einsehen. Sie können die Anwendungsstammdaten wie Kathegorien, Fachrichtungen und Institute bearbeiten. Sie haben vollen Zugriff auf die Daten anderer Nutzer und sind in der Lage Admin-Mails zu versenden.
 
 ## Oberfläche
-Es folgt eine Kurzübersicht der verscheidenen Teile der Anwednung. Die Oberfläche der Anwendung ist nach den Nutzergruppen aufgeteilt.
+In den folgenden Abschnitten sollen die Funktionalitäten der Anwendung anhand ihrer Oberfläche erläutert werden. Für den Fall, dass sich eine Ansicht zwischen den Nutzergruppen unterscheidet, wird deutlich gemacht, welche Elemente für welche Nutzergruppe sichtbar sind. Beim Einfügen von einzelnen Oberflächenelementen wie Modalen, Notifications o.ä. wird darauf geachtet, dass diese die Maße von 450pt x 450pt nicht überschreiten.
 
 - [Registrierung](Registrierung)
 - [Allgemein](Allgemein)
