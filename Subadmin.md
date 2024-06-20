@@ -1,4 +1,11 @@
-Unter dieser Route sind die Reiter `Administration` und `Eigene Statistiken` sowie deren Subrouten vereint (vgl. [Navbar](https://github.com/sekassel-research/fit-frontend/wiki/Allgemein#navbar)). 
+Unter dieser Route sind die Reiter `Administration` und `Eigene Statistiken` sowie deren Subrouten vereint (vgl. [Navbar](https://github.com/sekassel-research/fit-frontend/wiki/Allgemein#landingpage-home)). 
 
 ### Institution verwalten (`/subadmin/institution`)
+Diese Ansicht lässt den Nutzer die Stammdaten der eigenen Institution verwalten. Neben dem Namen der Institution sind 5 weitere Datenpunkte festlegbar.  
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/subadmin_institution_view.png|alt=subadmin_institution_view]]  
+
+- **1️⃣** Hier kann die Art der Institution festgelegt werden. Die auswählbaren Daten stammen aus der Datei `utils.constants.ts` ([hier](https://github.com/sekassel-research/fit-frontend/blob/main/src/app/core/constants/utils.constants.ts)) und sind statisch.
+- **2️⃣** Hier kann das Budesland, in dem sich die Institution befindet, festgelegt werden. Die auswählbaren Daten stammen aus der Datei `utils.constants.ts` ([hier](https://github.com/sekassel-research/fit-frontend/blob/main/src/app/core/constants/utils.constants.ts)) und sind statisch.
+- **3️⃣** Hier können die Bezeichnungen der Fachrichbereiche einer Institution festgelegt werden. Über die **+** und **-** Buttons werden diese hinzugefügt oder entfernt.
+- **4️⃣** Hier können Kontaktpersonen für die Institution hinzugefügt werden. Kontaktpersonen bestehen aus `Name`, `Emailadresse` und einer `Telefonnummer`. Kontaktpersonen werden außerhalb dieser Ansicht nur in einer Übersicht über Kontaktpersonen im Bereich der Admins angezeigt. Die Notwendigkeit für diese Daten besteht darin, dass Kontaktpersonen nicht zwingend einen Account im FIT besitzen, diese aber bei Fragen oder Problemen mit Informationen ihre Institution betreffend von den Admins des FIT erreichbar sein müssen.
+- **5️⃣** Hier können (Email-)Domains eingegeben werden, welche der Institution zugeordnet werden können. Bei der Registrierung eines Nutzers wird dessen Emailadresse gegen die Angaber der Domains aller Institutonen abgeprüft um festzusetllen, ob dieser Teil des FIT Netzwerkes ist und Zugriff auf dessen Funktionen haben darf (Institutionen zahlen Geld um das FIT nutzen zu dürfen).
