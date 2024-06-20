@@ -14,3 +14,12 @@ Die Anwendung teilt ihr Nutzer in 4 wesendliche Gruppen auf. Jede Gruppe behält
 - **Sub-Admin** sind Nutzer, die Daten ihres eigenen Institutes verwalten können. Zum einen zählt hierzu die Einsicht der Statistiken des Instituts (z.B. Nutzer pro Jahr). Zum anderen können diese die Stammdaten ihres Institutes bearbeiten und die internen Mitteilungen aller Authoren ihres Instituts einsehen sowie bearbeiten.
 
 - **Admin** sind Nutzer, die vollen Featureumfang haben. Sie können die platformweiten Statistiken einsehen. Sie können die Anwendungsstammdaten wie Kathegorien, Fachrichtungen und Institute bearbeiten. Sie haben vollen Zugriff auf die Daten anderer Nutzer und sind in der Lage Admin-Mails zu versenden.
+
+## Oberfläche
+Es folgt eine Kurzübersicht der verscheidenen Teile der Anwednung. Die Oberfläche der Anwendung ist nach den Nutzergruppen aufgeteilt.
+
+- [Registrierung](Registrierung)
+- [Allgemein](Allgemein)
+- [Author]()
+- [Subadmin]()
+- [Admin]()

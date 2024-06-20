@@ -18,7 +18,7 @@ In dieser Ansicht werden die letzten Angaben der Nutzer abgefragt. **Ohne diese 
 **Pflichtfelder**  
 sind hier **Statusgruppe** (z.B. Professor oder Student) und **Institution** (z.B. Universität Kassel). Diese beiden Angaben können später angepasst werden.  
 Weiterhin müssen hier bereits die Angaben zum Newsletter gemacht werden, um die Registrierung zu finalisieren. Dazu muss zunächst eine **Kategorie**, dann eine **Fachrichtung** und zuletzt ein **Wochentag** ausgewählt werden. Diese bestimmen Inhalt und Zeitpunkt des Newsletters. Alle drei Angaben lassen eine Mehrfachauswahl zu. Wurden alle Angaben korrekt getätigt, so wird folgende Meldung angezeigt und die Registrierung ist abgeschlossen.  
-[[https://github.com/sekassel-research/fit-frontend/wiki/assets/register_success_view.png|alt=register_success]]   
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/register_success_view.png|alt=register_success]]  
 
 # Nutzung
 
@@ -57,14 +57,15 @@ Die Schnellübersicht der Landingpage stellt drei separate Listen dar, welche na
 ### Footer 4️⃣
 Befindet sich auf jeder Seite der FIT-Anwendung. Neben einer E-Mail-Adresse für Rückfragen können über einen integrierten Link die Datenschutzbestimmungen der Anwendung eingesehen werden.
 
-## Author (`/author`)\
+## Author (`/author`)
+Dieser Bereich kann nur mit den Rollen 
 
 ### Artikel (`/author/articles`)
 Implementierung WIP
 
 ### Internal Messages (`/author/internalMessages`)
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/author_internal_message_view.png|alt=author_internal_message_view]]  
-In der obigen Ansicht können die ausstehenden internen Nachrichten eingesehen werden. Intern Nachrichten werden bei der Erstellung automatisch dem Institut des Verfassers zugeordnet und auch nur an die Mitglieder dieses Instituts versendet.  
+In der obigen Ansicht können die eigenen ausstehenden internen Nachrichten eingesehen werden. Intern Nachrichten werden bei der Erstellung automatisch dem Institut des Verfassers zugeordnet und auch nur an die Mitglieder dieses Instituts versendet.  
 Zentral in dieser Ansicht ist die Tabelarische darstellung der Nachrichten. Neben einer Checkbox und dem Titel wird in der dritten Spalte angezeigt, ob die Nachricht bereits versendet wurde. Die vierte Spalte zeigt das Datum an, zu welchem die Nachricht versendet werden soll.  
 **WICHTIG!:** Interne Nachrichten werden immer am daraufolgenden Montag zum Erstellungsdarum versendet. Dieser wird vom `monday.helper.ts` ([hier](https://github.com/sekassel-research/fit-frontend/blob/master/src/app/core/utils/monday.helper.ts)) berechnet.
 
@@ -77,6 +78,12 @@ Neben der Tabelle gibt es auf dieser Ansicht noch 2 weitere wichtige Funktionen.
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/internal_message_create_or_edit_view.png|alt=internal_message_create_or_edit_view]]  
 Hier können Titel und Text, sowie Zusatzinformationen für eine interne Mitteilung eigegeben werden. Am unteren Ende der Eingabe kann der Nutzer festlegen, das diese Mitteilung auch nach dem Versenden gesichert (also gespeichert) bleiben soll. Dies ist eine Möglichkeit um Mitteilung mehrfach zu versenden. Beim klick auf den `Sichern`-Button (egal ob anlegen oder aktualisieren) wird die Mitteilung automatisch für den nächst möglichen Montag eingeplant. Wenn das speicher erfolgreich war, wird dem Nutzer noch folgende Nachricht angezeigt  
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/internal_message_success.png|alt=internal_message_success]]  
+
+## Subadmin (`/subadmin`)
+Unter dieser Route sind die Reiter `Administration` und `Eigene Statistiken` sowie deren Subrouten vereint (vgl. [Navbar](https://github.com/sekassel-research/fit-frontend/wiki/Oberfl%C3%A4che#navbar)). 
+
+### Institution verwalten (`/subadmin/institution`)
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/subadmin_institution_view.png|alt=subadmin_institution_view]]  
 
 ## Settings (`/settings`)
 Enthält die Auswahlmöglichkeiten **Profil** und **Newsletter** und lässt den Nutzer seine eigenen Stammdaten anpassen.
