@@ -20,6 +20,6 @@ Es folgt eine Kurzübersicht der verscheidenen Teile der Anwednung. Die Oberflä
 
 - [Registrierung](Registrierung)
 - [Allgemein](Allgemein)
-- [Author]()
-- [Subadmin]()
-- [Admin]()
+- [Author (`/author`)](Author)
+- [Subadmin (`/subadmin`)](Subadmin)
+- [Admin (`/admin`)](Admin)
