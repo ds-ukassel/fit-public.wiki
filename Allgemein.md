@@ -50,9 +50,9 @@ In dieser Ansicht, welche Teil von Keycloak selbst ist, kann das neu gewählte P
 ### Newsletter (`/settings/newsletter`)
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/settings_newsletter_view.png|alt=settings_newsletter_view]]  
 In der obigen Ansicht können die Newsletter-Einstellungen des Nutzers angepasst werden. Neben den Angaben über das Interessengebiet und den Zeitpunkt des Newsletters können hier zusätzliche Einstellungen getätigt werden.
-- **1️⃣** Zeigt eine Schaltfläche, über die festgelegt wird, das der Nutzer alle Artikel seines Institutes zugesendet bekommt, auch wenn diese nicht in sein angegebenes Interessensgebiet fallen.  
-- **2️⃣** Zeigt eine Schaltfläche, über die festgelegt wird, ob der nutzer interne Mitteilungen empfangen möchte, oder nicht.
-- **3️⃣** Zeigt einen Butten, über den der aktuell eingestellte Newsletter abgemeldet werden kann. Nach betätigung des Buttons öffnet sich folgendes Modal:
+- **1️⃣** Zeigt eine Schaltfläche, über die festgelegt wird, dass der Nutzer alle Artikel seines Institutes zugesendet bekommt, auch wenn diese nicht in sein angegebenes Interessengebiet fallen.  
+- **2️⃣** Zeigt eine Schaltfläche, über die festgelegt wird, ob der Nutzer interne Mitteilungen empfangen möchte, oder nicht.
+- **3️⃣** Zeigt einen Button, über den der aktuell eingestellte Newsletter abgemeldet werden kann. Nach Betätigung des Buttons öffnet sich folgendes Modal:
 
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/cancel_newsletter_view.png|alt=cancel_newsletter_view]]  
 Bestätigt der Nutzer das Modal, wird der Newsletter abgemeldet und die Daten zurückgesetzt.
