@@ -30,6 +30,9 @@ de
 In diesem Tortendiagramm wird dargestellt, wie die Verteilung der Nutzer in den Fachgebieten der Institution ist. Das Tortendiagramm gibt diese Information in Prozent wieder. Über die Schaltfläche **1️⃣** kann auf eine Darstellung in einem Balkendiagramm umgeschaltet werden, welche die tatsächlichen Nutzerzahlen anzeigt.
 
 #### Nutzer der Institution nach Personengruppen (`?sortBy=statusGroup`)
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/subadmin_statistics_status_group.png|alt=subadmin_statistics_status_group]]  
+In diesem Torten- und Balkendiagrammm wird dargestellt, wie die Verteilung der Nutzer nach Personengruppen (wie z.B. Professor, Doktorand etc.) der Institution ist.
+
 #### Empfängt alle Institutions Artikel (`?sortBy=institutionArtikle`)
 #### Empfängt Interne Mitteilungen (`?sortBy=internalMessages`)
 #### Wochentag Übersicht (`?sortBy=daysMessages`)
