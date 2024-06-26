@@ -24,8 +24,11 @@ In diesem Balkendiagramm wird dargestellt, wie viele neue Nutzer pro Jahr hinzug
 #### Neue Nutzer der Institution pro Monat (`?sortBy=newMonthlyUser`)
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/subadmin_statistics_newMonthlyUser.png|alt=subadmin_statistics_newMonthlyUser]]  
 In diesem Balkendiagramm wird dargestellt, wie viele neue Nutzer pro Monat eines ausgewählten Jahres hinzugekommen sind. Die Auswahl des Jahres geschrieht über die Schaltfläche am oberen Ende des Diagramms (**1️⃣**)
-
+de
 #### Nutzer der Institution nach Fachgebieten (`?sortBy=department`)
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/subadmin_statistics_department.png|alt=subadmin_statistics_department]]  
+In diesem Tortendiagramm wird dargestellt, wie die Verteilung der Nutzer in den Fachgebieten der Institution ist. Das Tortendiagramm gibt diese Information in Prozent wieder. Über die Schaltfläche **1️⃣** kann auf eine Darstellung in einem Balkendiagramm umgeschaltet werden, welche die tatsächlichen Nutzerzahlen anzeigt.
+
 #### Nutzer der Institution nach Personengruppen (`?sortBy=statusGroup`)
 #### Empfängt alle Institutions Artikel (`?sortBy=institutionArtikle`)
 #### Empfängt Interne Mitteilungen (`?sortBy=internalMessages`)
