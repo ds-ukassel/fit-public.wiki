@@ -12,3 +12,18 @@ Diese Ansicht lässt den Nutzer die Stammdaten der eigenen Institution verwalten
 
 ### Interne Mitteilungen verwalten (`/subadmin/internalMessages`)
 Diese Ansicht ist identisch zu der im Abschnitt [Author/Interne Mitteilungen](https://github.com/sekassel-research/fit-frontend/wiki/Author#internal-messages-authorinternalmessages) beschriebenen Oberfläche. Im Code stelle sie zwei verscheidene Komponenten dar, die ledigleich einen identischen Aufbau der Oberfläche besitzen. Der Unterschied beider Komponenten liegt darin, das in der Übersicht der Subadmin die Mitteilungen aller Nutzer des eigenen Institutes eingesehen und bearbeitet werden können, wärend es beim Author nur die eigenen Mitteilungen sind.
+
+### Eigene Statistiklen (`statistics/subadmin/user`)
+Diese Ansicht ist in 7 weitere unterteilt. Diese können über die Auswahl auf der linken Seite **1️⃣** eingebledet werden. Jede der hier enthaltenen Diagramme stellt die Nutzer der eigenen Institution nach unterschiedlichen Kriterien dar. Am oberen Rand der Diagramme **2️⃣** wird die Gesamtanzahl der Nutzer aus dem eigenen Institut dargestellt.  
+Folgende Diagramme können hier eingesehen werden:
+
+#### Neue Nutzer der Institution pro Jahr (`?sortBy=newUser`)
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/subadmin_statistics_newUser.png|alt=subadmin_statistics_newUser]]  
+In diesem Diagramm wird dargestellt, wie viele neue Nutzer pro Jahr hinzugekommen sind. Die Daten hierfür werden aus dem `registerDate` des User-Objektes extrahiert.
+
+#### Neue Nutzer der Institution pro Monat (`?sortBy=newMonthlyUser`)
+#### Nutzer der Institution nach Fachgebieten (`?sortBy=department`)
+#### Nutzer der Institution nach Personengruppen (`?sortBy=statusGroup`)
+#### Empfängt alle Institutions Artikel (`?sortBy=institutionArtikle`)
+#### Empfängt Interne Mitteilungen (`?sortBy=internalMessages`)
+#### Wochentag Übersicht (`?sortBy=daysMessages`)
