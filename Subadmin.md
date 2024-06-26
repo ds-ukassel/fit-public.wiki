@@ -19,9 +19,12 @@ Folgende Diagramme können hier eingesehen werden:
 
 #### Neue Nutzer der Institution pro Jahr (`?sortBy=newUser`)
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/subadmin_statistics_newUser.png|alt=subadmin_statistics_newUser]]  
-In diesem Diagramm wird dargestellt, wie viele neue Nutzer pro Jahr hinzugekommen sind. Die Daten hierfür werden aus dem `registerDate` des User-Objektes extrahiert.
+In diesem Balkendiagramm wird dargestellt, wie viele neue Nutzer pro Jahr hinzugekommen sind. Die Daten hierfür werden aus dem UUID des User-Objektes extrahiert (siehe Zeile 331ff [hier](https://github.com/sekassel-research/fit-backend-service/blob/master/src/statistic/statistic.service.ts#L329)).
 
 #### Neue Nutzer der Institution pro Monat (`?sortBy=newMonthlyUser`)
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/subadmin_statistics_newMonthlyUser.png|alt=subadmin_statistics_newMonthlyUser]]  
+In diesem Balkendiagramm wird dargestellt, wie viele neue Nutzer pro Monat eines ausgewählten Jahres hinzugekommen sind. Die Auswahl des Jahres geschrieht über die Schaltfläche am oberen Ende des Diagramms (**1️⃣**)
+
 #### Nutzer der Institution nach Fachgebieten (`?sortBy=department`)
 #### Nutzer der Institution nach Personengruppen (`?sortBy=statusGroup`)
 #### Empfängt alle Institutions Artikel (`?sortBy=institutionArtikle`)
