@@ -1,3 +1,10 @@
+## Adminbereich (`/admin`)
+Dieser Abschnitt ermöglicht den Zugriff auch sämmntliche Daten der Anwendung. Administratoren können hier von Artikeln über Kategorien bis hin zu Nutzerdaten alles einsehen und bearbeiten.
+
+### Kategorien (`/admin/topics`)
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/admin_topics.png|alt=admin_topics]]  
+In dieser Übersicht werden Kategorien in einer Tabelle dargestellt. Kategorien werden genutzt, um erstellte Artikel näher zu spezifizieren. Nutzer können in ihrem Newsletter-Abonnement Kategorien auswäher die sie interessieren. Mittels des Erstellen Buttons oben rechts in der Ansicht (**1️⃣**) können weitere Kategorien angelegt werden. Bei einem klick auf eine Spalte der Tabelle mit den bestehenden Kategorien können diese bearbeitet werden.
+
 ## Alle Statistiken (`/statistics`)
 Dieser Abschnitt ist in die Subrouten **Artikel** und **Nutzer** unterteilt. Die jeweiligen Diagramme umfassen die Daten der gesammten Anwendung und besitzen keine restriktionen durch Institutionen o.ä.
 
