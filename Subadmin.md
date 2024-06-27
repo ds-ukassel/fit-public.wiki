@@ -34,5 +34,13 @@ In diesem Tortendiagramm wird dargestellt, wie die Verteilung der Nutzer in den 
 In diesem Torten- und Balkendiagrammm wird dargestellt, wie die Verteilung der Nutzer nach Personengruppen (wie z.B. Professor, Doktorand etc.) der Institution ist.
 
 #### Empfängt alle Institutions Artikel (`?sortBy=institutionArtikle`)
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/subadmin_statistics_institution_article.png|alt=subadmin_statistics_institution_article]]  
+In diesem Torten- und Balkendiagramm wird dargestellt, wie viele Nutzer die Option ausgewählt haben, alle Artikel ihres Institutes (ungeachtet der präferierten Kathegorien oder Interessensbereiche) im Neswletter zugesendet zu bekommen (vgl. [hier](https://github.com/sekassel-research/fit-frontend/wiki/Allgemein#newsletter-settingsnewsletter)). Zusätzlich wird auch angezeigt, welche Nutzer kar kein Abo angegeben haben. Das Tortendiagramm zeigt diese daten weider prozentual an, das Balkendiagramm die exakten Werte.
+
 #### Empfängt Interne Mitteilungen (`?sortBy=internalMessages`)
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/subadmin_statistics_internal_messages.png|alt=subadmin_statistics_internal_messages]]  
+In diesem Torten- und Balkendiagramm wird dargestellt, wie viele Nutzer die Option ausgewählt habe, keine internen Mitteilungen zu erhalten (vgl. [hier](https://github.com/sekassel-research/fit-frontend/wiki/Allgemein#newsletter-settingsnewsletter)). Dieser Wert ist nach Registrierung automatisiert auf `true` gesetzt. Die "kein Abonnement" Angaben ergeben sich aus fehlerhaften Datensätzen, bei denen dieser Wert auf `null` steht. 
+
 #### Wochentag Übersicht (`?sortBy=daysMessages`)
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/subadmin_statistics_days.png|alt=subadmin_statistics_days]]  
+In diesem Balkendiagramm wird dargestellt, an welchen Wochentagen die Nutzert angegeben haben, dass sie ihre Newsletter erhalten möchten.
