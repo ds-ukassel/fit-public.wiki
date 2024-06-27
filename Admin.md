@@ -22,3 +22,15 @@ In diesem gestabelten Balkendiagramm wird dargestellt, wie viele Artikel in eine
 
 ### Nutzer (`/statistics/uses`)
 Die 3 Unteransichten dieses Abschnittes werden über das Seitenmenu angesteuert.
+
+**Nutzer nach Institution**
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/admin_statistics_user_institution.png|alt=admin_statistics_user_institution]]  
+In diesem Balkendiagramm wird dargestellt, wie viele Nutzer pro Institution einen Account erstellt haben.
+
+**Nutzer pro Jahr**
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/admin_statistics_user_year.png|alt=admin_statistics_user_year]]  
+In diesem Balkendiagramm wird dargestellt, wie viele Nutzer pro Jahr einen Account erstellt haben.
+
+**Nutzer nach Personengruppen**
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/admin_statistics_user_group.png|alt=admin_statistics_user_group]]  
+In diesem Torten- und Balkendiagrammm wird dargestellt, wie die Verteilung der Nutzer nach Personengruppen (wie z.B. Professor, Doktorand etc.) ist.
