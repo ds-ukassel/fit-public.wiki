@@ -22,7 +22,8 @@ Diese Übersicht gleicht der Ansicht [auhtor/article](https://github.com/sekasse
 Diese Übersicht gleicht der Ansicht [admin/topics](https://github.com/sekassel-research/fit-frontend/wiki/Admin#kategorien-admintopics). Einzige Ausnahme bildet das keine "Art der Kategorie" in der Tabelle angezeigt wird.
 
 ### Institutionen (`/admin/insitutions`)
-
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/admin_institution.png|alt=admin_institution]]  
+In dieser Übersicht werden Institutionen in einer Tabelle dargestellt. Mittels des Erstellen Buttons oben rechts in der Ansicht (**1️⃣**) können weitere Institutionen angelegt werden. Bei einem klick auf eine Spalte der Tabelle mit den bestehenden Institutionen können diese bearbeitet werden. Beide Aktionen öffnen dieselbe Ansicht wie bei der bearbeitung im Bereich der Subadmins (vgl. [subadmin/institution](https://github.com/sekassel-research/fit-frontend/wiki/Subadmin#institution-verwalten-subadmininstitution))
 
 ---
 
