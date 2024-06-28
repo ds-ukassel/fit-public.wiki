@@ -1,7 +1,16 @@
 Dieser Bereich ist mit Rolle "Author" oder höher verfügbar.
 
 ### Artikel (`/author/articles`)
-Implementierung WIP
+Diese Übersicht gleicht der Ansicht [/article](https://github.com/sekassel-research/fit-frontend/wiki/Allgemein#kategorien). Einzige Ausnahme bildet die "Erstellen"-Button am oberen Ende der Ansicht. Bei einem Klick auf diesen öffnet sich eine Ansicht zur Erstellung eines Artikels. Zur Übersichtlichketi wird diese im folgenden in 2 Teile unterteilt:  
+
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/author_article_create_first.png|alt=author_article_create_first]]  
+Der erste Teil der Artikelerstellung umfasst den eigentlichen Inhalt des Artikel. Angefanen mir einem `Titel` einer `Kurzbeschreibung` und einer ausführlichen `Beschreibung`.  
+Darauf folgt ein Feld (**1️⃣**) zur Spezifizierung der `Einreichungsform` (z.B. Anträge). Das Datumsfeld **2️⃣** legt die `Frist` für die zuvor angegebene Einreichungsform fest.  
+Nachdem diese Angaben gemacht sind, kann über das Felde **3️⃣** die Institution und über Feld **4️⃣** das Bundesland eingestelltwerden, für die dieser Artikel relevant ist. Zuletzt muss noch eine `Link` eingefügt werden, über den weitere Informationen zu erhalten sind. **Pflichtfelder** sind `Titel`, `Einreichungsform` und dessen `Frist`, sowie mindestens ein `Link`.
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/author_article_create_second.png|alt=author_article_create_second]]  
+Im zweiten Teil der Ansicht werden die anwendungsspezifischen Daten behandelt. Diese sind zunächst die Pflichtfelder für die `Fachrichtung` und die `Kategorie` unter die der erstellte Artikel eingeordet werden soll.  
+Abschließend muss über das Datumsfeld **5️⃣** die `Gültikeit` des Artikels angegeben werden. In der Regel sind die `Frist` und die `Gültigkeit` eines Artikels dasselbe Datum. Nur in seltenen Ausnahmen ist dies nicht der Fall.  
+Eine der geplanten Ausnahmen bildet der `Dauerhafte Artikel` der über den Toggle **6️⃣** eingestellt werden kann. Wird dies ausgewählt, entfallen `Frist` und `Gültigkeit`als Pflichfelder. Dauerhafte Artikel werden einal pro Quartal in einem gesonderten Abschnitt des Newsletters angegeben.
 
 ### Internal Messages (`/author/internalMessages`)
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/author_internal_message_view.png|alt=author_internal_message_view]]  

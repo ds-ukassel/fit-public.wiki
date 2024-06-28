@@ -16,7 +16,7 @@ Die Unterscheidung der zwischen Kategorie und Fachrichtung ist sowohl durch die 
 - **3️⃣** Durch die Auswahl des Toggelbuttons kann festgelegt werden, das die Kategorie als "unsichtbar" markiert wird. Im aktuellen Stand der Anwendung (`v3.0.2`) wird dies in keiner Abfrage berücksichtigt. Ursprüglich war geplant, dies dazu zu verwenden die Kategorie für Nutzer auszublenden, sollte die Kategorie nicht mehr relevant sein.
 
 ### Artikel (`/admin/articles`)
-Diese Übersicht gleicht der Ansicht [auhtor/article](https://github.com/sekassel-research/fit-frontend/wiki/Author#artikel-authorarticles). Einzige Ausnahme bildet die Navigationsleiste auf der linken Seite des Adminbereichs.
+Diese Übersicht gleicht der Ansicht [author/article](https://github.com/sekassel-research/fit-frontend/wiki/Author#artikel-authorarticles). Einzige Ausnahme bildet die Navigationsleiste auf der linken Seite des Adminbereichs.
 
 ### Fachrichtungen (`/admin/subjectareas`)
 Diese Übersicht gleicht der Ansicht [admin/topics](https://github.com/sekassel-research/fit-frontend/wiki/Admin#kategorien-admintopics). Einzige Ausnahme bildet das keine "Art der Kategorie" in der Tabelle angezeigt wird.

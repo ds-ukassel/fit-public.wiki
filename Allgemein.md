@@ -6,11 +6,10 @@ Nach regulärem Login ist dies die Startseite der Anwendung für jeden Nutzer. D
 Am oberen Rand ist die Navbar der Anwendung zu sehen. Diese wird je nach Nutzergruppe der NutzerInnen um weitere Schaltflächen erweitert.  
 **Grundfunktionen**
 - `Home` leitet auf die Startseite (also die bereits hier zu sehende Ansicht) 
-- `Kategorie` leitet auf eine Listenansicht aller Kategorien. Nach Auswahl einer dieser, können Nutzer die darin enthaltenen Artikel einsehen (sofern sie Zugriff auf diesen haben) 
-- `Archiv` leitet auf eine Listenansicht aller Kategorien. Nach Auswahl einer dieser, können Nutzer die darin enthaltenen **archivierten** Artikel einsehen (TODO PRÜFEN)  
+- `Kategorien` leitet auf eine Sammelansicht aller Kategorien. Nach Auswahl einer dieser, können Nutzer die darin enthaltenen Artikel einsehen (sofern sie Zugriff auf diesen haben) 
+- `Artikel` leitet auf eine Listenansicht aller Artiekl. Hier können Artikel, die für ihn/sie "zugelassen" sind, einsehen.  
 - `Einstellungen` leitet auf die Daten des eigenen Nutzers weiter. Hier können persönliche Angaben und die Newslettereinstellungen bearbeitet werden.
 - `Kontakt` leitet auf eine Ansicht mit (einer einzigen) Kontaktmöglichkeit bei Problemen aller Art.
-- `Artikelsuche` sucht den gegebenen Begriff in sämtlichen Daten aller Artikel (Titel, Beschreibung, Links etc.) und wechselt zu einer Auflistung dieser (selbe Ansicht wie nach Kategorieauswahl).
 - `Logout`-Button loggt den Nutzer aus.
 
 **Author** Erweiterung (blau)
@@ -34,6 +33,10 @@ Die Schnellübersicht der Landingpage stellt drei separate Listen dar, welche na
 Befindet sich auf jeder Seite der FIT-Anwendung. Neben einer E-Mail-Adresse für Rückfragen können über einen integrierten Link die Datenschutzbestimmungen der Anwendung eingesehen werden.
 
 ---
+
+## Kategorien (`/topics`)
+
+## Artikel (`/articles`)
 
 ## Settings (`/settings`)
 Enthält die Auswahlmöglichkeiten **Profil** und **Newsletter** und lässt den Nutzer seine eigenen Stammdaten anpassen.
