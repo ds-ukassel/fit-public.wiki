@@ -42,6 +42,13 @@ Hier kann, ähnlich zur [Registrierung](Registrierung), das Stammdatenblatt und 
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/admin_contacts.png|alt=admin_contacts]]  
 In dieser Übersicht werden Kontaktpersonen der Institutionen in einer Tabelle angezeigt. Ähnlich zu der Übersicht der Nutzer im vorherigen Abschnitt können auch hier die Personen nach Namen und Institution gefiltert werden. Dieser wird nur angewendet wenn der Button **1️⃣** geklicht wird, Button **2️⃣** exportiert die aktuelle Liste als Excel und Button **3️⃣** öffnet das E-Mailprogramm.  
 Die Daten für diese Tabelle stammen aus den Angaben der Institutionen (vgl. [subadmin/institution](https://github.com/sekassel-research/fit-frontend/wiki/Subadmin#institution-verwalten-subadmininstitution)) und können auch nur über diese angepasst werden.
+
+### Admin-Mails (`/admin/mailing`)
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/admin_mail.png|alt=admin_mail]]  
+In dieser Ansicht können E-Mails verfasst werden, die zum Informationsaustasch zwischen den Admins und Subadmins genutzt werden. Über die Eingabemöglichkeit im oberen Teil werden `Titel`, `Text` und `Versanddatum` der Mail festgelget. Sobald die Angaben gespeichert sind, werden diese in der unteren Tabelle aufgelistet. Neben den ursprüglichen Angaben werden ebenfalls der Verfasser der Mail, sowie dessen Versandstatus angezeigt. Mit einem klick auf eine Zeile der Tabelle werden die Daten in die Eingabemaske darüber geladen und können so ohne neue Ansicht geänder werden.
+
+### Technick-Team (`/admin/tech`)
+
 ---
 
 ## Alle Statistiken (`/statistics`)
