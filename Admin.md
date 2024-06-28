@@ -25,6 +25,19 @@ Diese Übersicht gleicht der Ansicht [admin/topics](https://github.com/sekassel-
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/admin_institution.png|alt=admin_institution]]  
 In dieser Übersicht werden Institutionen in einer Tabelle dargestellt. Mittels des Erstellen Buttons oben rechts in der Ansicht (**1️⃣**) können weitere Institutionen angelegt werden. Bei einem klick auf eine Spalte der Tabelle mit den bestehenden Institutionen können diese bearbeitet werden. Beide Aktionen öffnen dieselbe Ansicht wie bei der bearbeitung im Bereich der Subadmins (vgl. [subadmin/institution](https://github.com/sekassel-research/fit-frontend/wiki/Subadmin#institution-verwalten-subadmininstitution))
 
+### Nutzer
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/admin_user.png|alt=admin_user]]  
+In dieser Übersicht werden Nutzer in einer Tabelle dargestellt. Oberhalb der Tabelle befindet sich ein Bereich zum Filtern der Nutzer. Dabei können (von links nach rechts) nach Vor- und Nachnamen, Nutzerrollen (`Admin`, `Subadmin` und `Author`) und Institutionen gefiltert werden. Sobald die gewüschenten Daten eingegeben sind, muss der "Nutzer finden"-Button (**1️⃣**) geklickt werden um eine ensprechende Anfrage zu starten.  
+Zusätzlich können noch 2 weitere Aktionen ausgelößt werden, die auf die Gesamtheit der gefilterten Tabelle bezogen wird
+
+- **2️⃣** Exportiert eine Exceldatei mit den aktuell angezeigeten Nutzern mit den Daten, die bereits in der Tabelle zu sehen sind.
+
+- **3️⃣** Öffnet das im betriebsystem festgelgete E-Mailprogramm um eine Mail an alle Nutzer der Tabelle senden zu können.
+
+Beim klick auf eine Zeile der Nutzertabelle öffnet sich folgendes Modal:  
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/admin_user_edit.png|alt=admin_user_edit]]  
+Hier kann, ähnlich zur [Registrierung](Registrierung), das Stammdatenblatt und die Einstellung zum Newsletter eines Nutzers angepasst werden. Über die Tabs am oberen Ende des Modals (**1️⃣**) kann zwischen Stammdaten und Newsletter gewechselt werden. Besonders ist hier außerdem, dass über die Schaltfläche **2️⃣** die Nutzerrolle angepasst werden kann.
+
 ---
 
 ## Alle Statistiken (`/statistics`)
