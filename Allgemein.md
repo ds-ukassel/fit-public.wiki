@@ -35,6 +35,8 @@ Befindet sich auf jeder Seite der FIT-Anwendung. Neben einer E-Mail-Adresse für
 ---
 
 ## Kategorien (`/topics`)
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/topics_view.png|alt=topics_view]]  
+In der Sammelansicht der Kategorien sind diese, zusammen mit den Fachrichtungen dargestellt. Sofern vorhanden, wird eine Kurzbeschreibung angezeigt, welche das Verständniss für neue Nutzer vereinfachen soll. Beim Klick auf eines der Felder wechselt die Ansicht auf die [Artikel](https://github.com/sekassel-research/fit-frontend/wiki/Author#artikel-authorarticles)-Route und stellt die ausgewählte Kategorie/Fachrichtung als Filter ein.
 
 ## Artikel (`/articles`)
 

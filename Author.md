@@ -1,7 +1,7 @@
 Dieser Bereich ist mit Rolle "Author" oder höher verfügbar.
 
 ### Artikel (`/author/articles`)
-Diese Übersicht gleicht der Ansicht [/article](https://github.com/sekassel-research/fit-frontend/wiki/Allgemein#kategorien). Einzige Ausnahme bildet die "Erstellen"-Button am oberen Ende der Ansicht. Bei einem Klick auf diesen öffnet sich eine Ansicht zur Erstellung eines Artikels. Zur Übersichtlichketi wird diese im folgenden in 2 Teile unterteilt:  
+Diese Übersicht gleicht der Ansicht [/articles](https://github.com/sekassel-research/fit-frontend/wiki/Allgemein#artikel-articles). Einzige Ausnahme bildet die "Erstellen"-Button am oberen Ende der Ansicht. Bei einem Klick auf diesen öffnet sich eine Ansicht zur Erstellung eines Artikels. Zur Übersichtlichketi wird diese im folgenden in 2 Teile unterteilt:  
 
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/author_article_create_first.png|alt=author_article_create_first]]  
 Der erste Teil der Artikelerstellung umfasst den eigentlichen Inhalt des Artikel. Angefanen mir einem `Titel` einer `Kurzbeschreibung` und einer ausführlichen `Beschreibung`.  
