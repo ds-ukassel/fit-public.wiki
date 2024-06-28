@@ -49,6 +49,12 @@ Im unteren Teil der Ansicht ist die eigentliche Auflistung der Artikel zu sehen.
 Der Button zum bearbeiten des Artikels (**4️⃣**) ist auf dieser Ansicht nur dann zu sehen, wenn der Nutzer die `Admin`rolle hat. Über den Button daneben (oder einen klick auf den Titel) gelangt man zur Detailansicht der Artikel.
 
 ## Artikel Detail (`/articles/:id`)
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/articles_detail_view.png|alt=articles_detail_view]]  
+In dieser Ansicht ist der volle Umfang eines Artikels einsehbar. Von Oben nach Unten enthält diese folgende Informationen:  
+`Titel`, `Favorit`-Stern, `Erstellungsdatum`, `Anmeldefrist`, `Art der Anmeldung`, `hinzugefügte Kategorien`, `Kurzbeschreibung`, `Beschreibung`, `Gültigkeitsdatum` und zuletzt die angegeben `Links`.  
+Im Falle eines `dauerhaften Artikels` werden `Anmeldefrist` und `Gültigkeitsdatum` ausgebledet.
+
+---
 
 ## Settings (`/settings`)
 Enthält die Auswahlmöglichkeiten **Profil** und **Newsletter** und lässt den Nutzer seine eigenen Stammdaten anpassen.
