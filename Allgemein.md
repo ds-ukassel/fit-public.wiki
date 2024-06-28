@@ -36,9 +36,19 @@ Befindet sich auf jeder Seite der FIT-Anwendung. Neben einer E-Mail-Adresse für
 
 ## Kategorien (`/topics`)
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/topics_view.png|alt=topics_view]]  
-In der Sammelansicht der Kategorien sind diese, zusammen mit den Fachrichtungen dargestellt. Sofern vorhanden, wird eine Kurzbeschreibung angezeigt, welche das Verständniss für neue Nutzer vereinfachen soll. Beim Klick auf eines der Felder wechselt die Ansicht auf die [Artikel](https://github.com/sekassel-research/fit-frontend/wiki/Author#artikel-authorarticles)-Route und stellt die ausgewählte Kategorie/Fachrichtung als Filter ein.
+In der Sammelansicht der Kategorien sind diese, zusammen mit den Fachrichtungen dargestellt. Sofern vorhanden, wird eine Kurzbeschreibung angezeigt, welche das Verständniss für neue Nutzer vereinfachen soll. Beim Klick auf eines der Felder wechselt die Ansicht auf die [Artikel](https://github.com/sekassel-research/fit-frontend/wiki/Allgemein#artikel-articles)-Route und stellt die ausgewählte Kategorie/Fachrichtung als Filter ein.
 
 ## Artikel (`/articles`)
+In der Listenansicht der Artikel wird dem Nutzer ein fein einstellbare Übersicht der Daten ermöglicht. Dies kann in 2 Bereiche unterteilt werden:
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/articles_filter.png|alt=articles_filter]]  
+Im oberen Teil der Ansicht kann dies Liste der Artikel gefiltert werden. Die einfachen Optionen sind hier `Artikelname`, `Kategorie`, `Fachrichtung` und `Bundesland`. Zusätzlich dazu kann über die Radiobuttongroup **1️⃣** eingestellt werden, ob es sich bei den Artikeln um `archivierte` (Gültigkeit bereits abgelaufen), um `aktuelle` (Gültigkeit **nicht** abgelaufen) oder um `dauerhafte` Artikel handeln soll. Wie im Rest der Anwendung auch wird der eingestellte Filter erst über einen klick auf den "Filter anwenden"-Button (**2️⃣**) angewendet.  
+Darüber hinnaus kann über die Schaltfläche unter den Filtern (**3️⃣**) eine Sortierung der Artikel vorgenommen werden. Standardmäßig ist hier das `Erstellungsdatum` eingestellt.  
+
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/articles_list_view.png|alt=articles_list_view]]  
+Im unteren Teil der Ansicht ist die eigentliche Auflistung der Artikel zu sehen. Diese zeigen den `Titel` und `Beschreibung` des Artikels, sowei dessen `Erstelldatum` und `Anmeldefrist`. Neben dem Titel des Artikels wird ein Stern angezeigt (**3️⃣**). Dieser kann ausgewählt werden um diesen Artikel in die Favoriten (und damit in der Auflistung auf rechten Seite der [Home](Home)ansicht) aufzunehmen.  
+Der Button zum bearbeiten des Artikels (**4️⃣**) ist auf dieser Ansicht nur dann zu sehen, wenn der Nutzer die `Admin`rolle hat. Über den Button daneben (oder einen klick auf den Titel) gelangt man zur Detailansicht der Artikel.
+
+## Artikel Detail (`/articles/:id`)
 
 ## Settings (`/settings`)
 Enthält die Auswahlmöglichkeiten **Profil** und **Newsletter** und lässt den Nutzer seine eigenen Stammdaten anpassen.
