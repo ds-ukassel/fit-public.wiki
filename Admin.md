@@ -48,6 +48,8 @@ Die Daten für diese Tabelle stammen aus den Angaben der Institutionen (vgl. [su
 In dieser Ansicht können E-Mails verfasst werden, die zum Informationsaustasch zwischen den Admins und Subadmins genutzt werden. Über die Eingabemöglichkeit im oberen Teil werden `Titel`, `Text` und `Versanddatum` der Mail festgelget. Sobald die Angaben gespeichert sind, werden diese in der unteren Tabelle aufgelistet. Neben den ursprüglichen Angaben werden ebenfalls der Verfasser der Mail, sowie dessen Versandstatus angezeigt. Mit einem klick auf eine Zeile der Tabelle werden die Daten in die Eingabemaske darüber geladen und können so ohne neue Ansicht geänder werden.
 
 ### Technick-Team (`/admin/tech`)
+[[https://github.com/sekassel-research/fit-frontend/wiki/assets/admin_tech.png|alt=admin_tech]]  
+Diese Ansicht ist als Debug-Möglichkeit für das Entwicklungsteam des FIT angelegt worden. Über die Schaltflächen können der Email- und interen Mitteilungsversand des Backends manuel angestoßen werden, ohne das Daten aktualisiert oder Nachrichten versendet werden (siehe [mailing.controller.ts](https://github.com/sekassel-research/fit-backend-service/blob/master/src/mailing/mailing.controller.ts)). Über das Nummernfeld **1️⃣** wird der Wochentag festgelget, dessen Versand simuliert werden soll. Dabei ist zu beachten, das `0` dem Sonntag entspricht. Über den Button **2️⃣** werden dann der Newsletter und über den Button **3️⃣** die internen Mitteilungen simuliert.
 
 ---
 
