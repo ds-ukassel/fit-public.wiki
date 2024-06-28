@@ -1,9 +1,3 @@
-Welcome to the fit-public wiki!
-[Projekt](Projekt)
-
-
-## Entstehungsgeschichte
-
 ## Nutzergruppen
 Die Anwendung teilt ihre Nutzer in 4 wesentliche Gruppen auf. Jede Gruppe behält dabei die Rechte der vorangegangen und erhält die hier beschriebene Erweiterung.
 
