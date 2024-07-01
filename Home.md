@@ -17,3 +17,7 @@ In den folgenden Abschnitten sollen die Funktionalitäten der Anwendung anhand i
 - [Author (`/author`)](Author)
 - [Subadmin (`/subadmin`)](Subadmin)
 - [Admin (`/admin`)](Admin)
+
+## Backend-Logik
+Für die Informationen, auf welche Art und Weise die verschiedenen E-Mails versendet werden, gibt es hier eine Beschreibung:
+- [Mailversand](Mailversand)
