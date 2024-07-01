@@ -45,7 +45,9 @@ Die Daten für diese Tabelle stammen aus den Angaben der Institutionen (vgl. [su
 
 ### Admin-Mails (`/admin/mailing`)
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/admin_mail.png|alt=admin_mail]]
-TODO 
+Admin-Mails können auch als Systemnachricht bezeichnet werden. Diese geben den Admins die Möglichkeit eine Nachricht an alle Nutzer des FIT zu versenden. Eine Nachricht kann geplant oder sofort versendet werden. Dies unterscheidet sich durch das Angeben eines Datums (`Versenden planen am:`).
+Sollte kein Datum eingetragen werden, wird der Nutzer mittels einem Modal um Bestätigung der Aktion gebeten.
+Es können nur Admin-Mails bearbeitet werden, welche noch nicht versendet wurden. Beim Klick auf eine Zeile in der Tabelle der Admin-Mails wird diese, falls bearbeitbar, in die darüber liegende Eingabemaske geladen und kann dort bearbeitet werden.
 
 ### Technick-Team (`/admin/tech`)
 [[https://github.com/sekassel-research/fit-frontend/wiki/assets/admin_tech.png|alt=admin_tech]]  
